@@ -81,17 +81,17 @@
   <tr>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/Sejalsoni30/BRIEFREADY">BRIEFREADY</a></strong><br />
-      <sub>From vague client requests to clear project decisions.</sub><br /><br />
+      <sub>Active project under development.</sub><br /><br />
       <sub><code>TypeScript</code> · 2026-12-22 · <a href="https://frontend-19dh.vercel.app">Live ↗</a></sub>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/Sejalsoni30/Sejal-Portfolio">Sejal-Portfolio</a></strong><br />
-      <sub>Interactive Full-Stack &amp; AI portfolio built with Vanilla JS, Canvas 2D star map, and…</sub><br /><br />
+      <sub>Interactive Full-Stack &amp; AI portfolio built with Vanilla JS, Canvas 2D star map, and 12 liv…</sub><br /><br />
       <sub><code>JavaScript</code> · 2026-12-21 · <a href="https://sejalsoni.xyz">Live ↗</a></sub>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/Sejalsoni30/VeriScope">VeriScope</a></strong><br />
-      <sub>Real-time, explainable misinformation analysis system (FastAPI, Streamlit).</sub><br /><br />
+      <sub>Active project under development.</sub><br /><br />
       <sub><code>Python</code> · 2026-12-21</sub>
     </td>
   </tr>
