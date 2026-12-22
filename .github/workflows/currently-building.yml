@@ -81,33 +81,29 @@ jobs:
               throw new Error("No eligible public repositories found.");
             }
 
-            const cells = repos.map((repo) => {
+            const items = repos.map((repo) => {
               const name = esc(repo.name);
               const repoUrl = esc(safeHttpUrl(repo.html_url));
               const demoUrl = safeHttpUrl(repo.homepage);
-              const desc = esc(truncate(repo.description));
+              const desc = esc(truncate(repo.description, 88));
               const lang = esc(repo.language || "Code");
               const date = esc((repo.pushed_at || "").slice(0, 10));
               const demoLink = demoUrl ? ` · <a href="${esc(demoUrl)}">Live ↗</a>` : "";
 
               return [
-                `    <td width="33%" valign="top">`,
-                `      <strong><a href="${repoUrl}">${name}</a></strong><br />`,
-                `      <sub>${desc}</sub><br /><br />`,
-                `      <sub><code>${lang}</code> · ${date}${demoLink}</sub>`,
-                `    </td>`,
+                `<p>`,
+                `  <strong><a href="${repoUrl}">${name}</a></strong> &nbsp;·&nbsp; <code>${lang}</code><br />`,
+                `  <sub>${desc}</sub><br />`,
+                `  <sub>Updated ${date}${demoLink}</sub>`,
+                `</p>`,
               ].join("\n");
             });
 
             const today = new Date().toISOString().slice(0, 10);
             const block = [
               START,
-              `<table width="100%">`,
-              `  <tr>`,
-              cells.join("\n"),
-              `  </tr>`,
-              `</table>`,
-              `<div align="right"><sub>Auto-updated daily via GitHub Actions · Last synced ${today} UTC</sub></div>`,
+              ...items,
+              `<sub>Auto-synced daily via GitHub Actions · ${today} UTC</sub>`,
               END,
             ].join("\n");
 
