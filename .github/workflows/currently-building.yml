@@ -1,0 +1,146 @@
+name: Update Currently Building Card
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (07:30 IST)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/currently-building.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: currently-building
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Sync Recent Activity
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Update README Currently Building section
+        env:
+          GH_USERNAME: Sejalsoni30
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node <<'EOF'
+          const fs = require("node:fs");
+
+          const START = "<!-- CURRENTLY-BUILDING:START -->";
+          const END = "<!-- CURRENTLY-BUILDING:END -->";
+          const USERNAME = process.env.GH_USERNAME || "Sejalsoni30";
+          const TOKEN = process.env.GITHUB_TOKEN;
+
+          const esc = (s) =>
+            String(s ?? "")
+              .replace(/&/g, "&amp;")
+              .replace(/</g, "&lt;")
+              .replace(/>/g, "&gt;")
+              .replace(/"/g, "&quot;");
+
+          const safeHttpUrl = (url) => {
+            if (!url || typeof url !== "string") return "";
+            const trimmed = url.trim();
+            return /^https?:\/\//i.test(trimmed) ? trimmed : "";
+          };
+
+          const truncate = (s, max = 92) => {
+            const clean = String(s || "").replace(/\s+/g, " ").trim();
+            if (!clean) return "Active project under development.";
+            return clean.length > max ? `${clean.slice(0, max - 1).trimEnd()}…` : clean;
+          };
+
+          async function main() {
+            const headers = {
+              "User-Agent": "currently-building-readme-bot",
+              Accept: "application/vnd.github+json",
+            };
+            if (TOKEN) headers.Authorization = `Bearer ${TOKEN}`;
+
+            const res = await fetch(
+              `https://api.github.com/users/${encodeURIComponent(USERNAME)}/repos?sort=pushed&per_page=15&type=owner`,
+              { headers }
+            );
+            if (!res.ok) {
+              throw new Error(`GitHub API returned ${res.status}: ${await res.text()}`);
+            }
+
+            const repos = (await res.json())
+              .filter((r) => !r.fork && !r.archived && r.name.toLowerCase() !== USERNAME.toLowerCase())
+              .slice(0, 3);
+
+            if (repos.length === 0) {
+              throw new Error("No eligible public repositories found.");
+            }
+
+            const cells = repos.map((repo) => {
+              const name = esc(repo.name);
+              const repoUrl = esc(safeHttpUrl(repo.html_url));
+              const demoUrl = safeHttpUrl(repo.homepage);
+              const desc = esc(truncate(repo.description));
+              const lang = esc(repo.language || "Code");
+              const date = esc((repo.pushed_at || "").slice(0, 10));
+              const demoLink = demoUrl ? ` · <a href="${esc(demoUrl)}">Live ↗</a>` : "";
+
+              return [
+                `    <td width="33%" valign="top">`,
+                `      <strong><a href="${repoUrl}">${name}</a></strong><br />`,
+                `      <sub>${desc}</sub><br /><br />`,
+                `      <sub><code>${lang}</code> · ${date}${demoLink}</sub>`,
+                `    </td>`,
+              ].join("\n");
+            });
+
+            const today = new Date().toISOString().slice(0, 10);
+            const block = [
+              START,
+              `<table width="100%">`,
+              `  <tr>`,
+              cells.join("\n"),
+              `  </tr>`,
+              `</table>`,
+              `<div align="right"><sub>Auto-updated daily via GitHub Actions · Last synced ${today} UTC</sub></div>`,
+              END,
+            ].join("\n");
+
+            const readme = fs.readFileSync("README.md", "utf8");
+            const startIdx = readme.indexOf(START);
+            const endIdx = readme.indexOf(END);
+            if (startIdx === -1 || endIdx === -1 || endIdx <= startIdx) {
+              throw new Error("Could not find CURRENTLY-BUILDING markers in README.md.");
+            }
+
+            const updated = `${readme.slice(0, startIdx)}${block}${readme.slice(endIdx + END.length)}`;
+            if (updated !== readme) {
+              fs.writeFileSync("README.md", updated, "utf8");
+              console.log("README.md updated with latest repositories.");
+            } else {
+              console.log("README.md is already up to date.");
+            }
+          }
+
+          main().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update Currently Building card"
+          git push

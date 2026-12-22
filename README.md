@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- ==================== HERO BANNER ==================== -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=225&section=header&text=SEJAL%20SONI&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20AI%20Integrations&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Sejal Soni Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=220&section=header&text=SEJAL%20SONI&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20AI%20Integrations&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Sejal Soni Header Banner" />
 
   <!-- ==================== ANIMATED TYPING SUBTITLE (ADAPTIVE) ==================== -->
   <a href="https://github.com/Sejalsoni30">
@@ -45,43 +45,22 @@
 
 <table width="100%">
   <tr>
-    <td width="60%" valign="top">
+    <td width="62%" valign="top">
       <h3>Building Reliable Web Products &amp; Practical AI Tools</h3>
       <p>
         Hi, I'm <strong>Sejal Soni</strong> — a <strong>Full-Stack Developer</strong> based in <strong>Balaghat, Madhya Pradesh, India</strong>, with a completed <strong>B.Tech in Computer Science and Engineering</strong> from <strong>Sardar Patel University, Balaghat</strong>.
       </p>
       <p>
-        I work across the full product lifecycle using <strong>TypeScript, React, Next.js, Node.js, Express, and MongoDB/PostgreSQL</strong>, turning complex ideas into fast, clean, user-friendly web applications.
-      </p>
-      <p>
-        Lately, I've focused on integrating <strong>practical AI capabilities</strong> — conversational assistants with Google Gemini, voice interactions, and smart document/media workflows — into real, deployed software.
+        I work across the full product lifecycle using <strong>TypeScript, React, Next.js, Node.js, Express, and MongoDB/PostgreSQL</strong> — integrating practical AI workflows like Google Gemini, voice interaction, and smart document automation into real, deployed software.
       </p>
     </td>
-    <td width="40%" valign="middle" align="center">
+    <td width="38%" valign="middle" align="center">
       <p>
         <img src="https://img.shields.io/badge/Location-Balaghat%2C_MP%2C_India-00B4D8?style=flat-square&labelColor=0A192F" alt="Location" /><br /><br />
         <img src="https://img.shields.io/badge/Degree-B.Tech_CSE_(Completed)-0077B5?style=flat-square&labelColor=0A192F" alt="Degree" /><br /><br />
-        <img src="https://img.shields.io/badge/College-SPU_Balaghat-2563EB?style=flat-square&labelColor=0A192F" alt="College" /><br /><br />
         <img src="https://img.shields.io/badge/Focus-MERN_%2B_AI_Integrations-7928CA?style=flat-square&labelColor=0A192F" alt="Focus" /><br /><br />
         <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-00B4D8?style=flat-square&labelColor=0A192F" alt="Status" />
       </p>
-    </td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h4>Full-Stack Engineering</h4>
-      <sub>Responsive React &amp; Next.js interfaces backed by clean REST APIs, auth flows, and type-safe state.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h4>Applied AI &amp; Automation</h4>
-      <sub>Practical Gemini AI assistants, Web Speech interfaces, and OCR workflows built into real products.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h4>Backend &amp; Cloud Data</h4>
-      <sub>Structured schemas and background jobs across MongoDB, PostgreSQL, MySQL, Redis, and Cloudinary.</sub>
     </td>
   </tr>
 </table>
@@ -90,71 +69,35 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,30:00B4D8,70:7928CA,100:0A192F&height=3" width="100%" alt="Divider" />
 <br />
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ==================== DYNAMIC CURRENTLY BUILDING CARD ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=42&text=TECH%20STACK&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" alt="Tech Stack" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=42&text=CURRENTLY%20BUILDING&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" alt="Currently Building" />
 </div>
 
 <br />
 
+<!-- CURRENTLY-BUILDING:START -->
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <h4>Frontend &amp; UI</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7&theme=light" />
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7&theme=dark" height="44" alt="Frontend Skills" />
-      </picture>
-      <br /><sub>HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js · Tailwind</sub>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Sejalsoni30/BRIEFREADY">BRIEFREADY</a></strong><br />
+      <sub>From vague client requests to clear project decisions.</sub><br /><br />
+      <sub><code>TypeScript</code> · 2026-12-22 · <a href="https://frontend-19dh.vercel.app">Live ↗</a></sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <h4>Backend &amp; Databases</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,postgres,mongodb,redis,mysql&perline=7&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,postgres,mongodb,redis,mysql&perline=7&theme=light" />
-        <img src="https://skillicons.dev/icons?i=nodejs,express,php,postgres,mongodb,redis,mysql&perline=7&theme=dark" height="44" alt="Backend and Database Skills" />
-      </picture>
-      <br /><sub>Node.js · Express · PHP · PostgreSQL · MongoDB · Redis · MySQL</sub>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Sejalsoni30/Sejal-Portfolio">Sejal-Portfolio</a></strong><br />
+      <sub>Interactive Full-Stack &amp; AI portfolio built with Vanilla JS, Canvas 2D star map, and…</sub><br /><br />
+      <sub><code>JavaScript</code> · 2026-12-21 · <a href="https://sejalsoni.xyz">Live ↗</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h4>Cloud, DevOps &amp; Tools</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,firebase,postman,vscode,vercel&perline=7&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,firebase,postman,vscode,vercel&perline=7&theme=light" />
-        <img src="https://skillicons.dev/icons?i=git,github,docker,firebase,postman,vscode,vercel&perline=7&theme=dark" height="44" alt="Tools and Cloud Skills" />
-      </picture>
-      <br /><sub>Git · GitHub · Docker · Firebase · Postman · VS Code · Vercel</sub>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <h4>AI &amp; Integrations</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Google_Gemini-AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white&labelColor=0A192F" alt="Google Gemini AI" />
-        <img src="https://img.shields.io/badge/Web_Speech_API-Voice-00B4D8?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0A192F" alt="Web Speech API" />
-        <img src="https://img.shields.io/badge/Cloudinary-Media-3448C5?style=flat-square&logo=cloudinary&logoColor=white&labelColor=0A192F" alt="Cloudinary" /><br />
-        <img src="https://img.shields.io/badge/BullMQ_%26_Redis-Queues-DC382D?style=flat-square&logo=redis&logoColor=white&labelColor=0A192F" alt="BullMQ and Redis" />
-        <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat-square&logo=prisma&logoColor=white&labelColor=0A192F" alt="Prisma" />
-        <img src="https://img.shields.io/badge/Firebase-Realtime-FFCA28?style=flat-square&logo=firebase&logoColor=white&labelColor=0A192F" alt="Firebase" />
-      </p>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Sejalsoni30/VeriScope">VeriScope</a></strong><br />
+      <sub>Real-time, explainable misinformation analysis system (FastAPI, Streamlit).</sub><br /><br />
+      <sub><code>Python</code> · 2026-12-21</sub>
     </td>
   </tr>
 </table>
-
-<details>
-  <summary><b>Explore Full Competency Matrix</b></summary>
-  <br />
-
-| Layer | Technologies | Typical Use |
-| :--- | :--- | :--- |
-| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS | Responsive SPAs, SSR/App Router apps, animated UI systems |
-| **Backend** | Node.js, Express.js, PHP, REST APIs, Prisma ORM | Auth/OAuth flows, modular APIs, background job queues |
-| **Databases** | MongoDB, MongoDB Atlas, PostgreSQL, MySQL, Redis | Document &amp; relational modeling, caching, async processing |
-| **AI &amp; Services** | Google Gemini AI, Web Speech API, Tesseract OCR, Prompt Engineering, Cloudinary | Conversational AI, voice input, OCR &amp; cloud media storage |
-| **Tools &amp; Cloud** | Git, GitHub, Docker, Firebase, Postman, VS Code, Vercel | Version control, API testing, containerization, deployments |
-
-</details>
+<div align="right"><sub>Auto-updated daily via GitHub Actions · Last synced 2026-12-22 UTC</sub></div>
+<!-- CURRENTLY-BUILDING:END -->
 
 <br />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,30:00B4D8,70:7928CA,100:0A192F&height=3" width="100%" alt="Divider" />
@@ -246,12 +189,85 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,30:00B4D8,70:7928CA,100:0A192F&height=3" width="100%" alt="Divider" />
 <br />
 
-<!-- ==================== EDUCATION & TRAINING ==================== -->
+<!-- ==================== COMPACT STACK & EDUCATION ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=42&text=EDUCATION%20%26%20TRAINING&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" alt="Education and Training" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=42&text=STACK%20%26%20BACKGROUND&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" alt="Stack and Background" />
 </div>
 
 <br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,nodejs,express,postgres,mongodb,redis,git,vercel&perline=13&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,nodejs,express,postgres,mongodb,redis,git,vercel&perline=13&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,nodejs,express,postgres,mongodb,redis,git,vercel&perline=13&theme=dark" height="40" alt="Core Tech Stack" />
+  </picture>
+</div>
+
+<br />
+
+<details>
+  <summary><b>Expand Full Technical Stack &amp; Competency Matrix</b></summary>
+  <br />
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Frontend &amp; UI</h4>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7&theme=light" />
+        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7&theme=dark" height="42" alt="Frontend Skills" />
+      </picture>
+      <br /><sub>HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js · Tailwind</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Backend &amp; Databases</h4>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,postgres,mongodb,redis,mysql&perline=7&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,postgres,mongodb,redis,mysql&perline=7&theme=light" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,php,postgres,mongodb,redis,mysql&perline=7&theme=dark" height="42" alt="Backend and Database Skills" />
+      </picture>
+      <br /><sub>Node.js · Express · PHP · PostgreSQL · MongoDB · Redis · MySQL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Cloud, DevOps &amp; Tools</h4>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,firebase,postman,vscode,vercel&perline=7&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,firebase,postman,vscode,vercel&perline=7&theme=light" />
+        <img src="https://skillicons.dev/icons?i=git,github,docker,firebase,postman,vscode,vercel&perline=7&theme=dark" height="42" alt="Tools and Cloud Skills" />
+      </picture>
+      <br /><sub>Git · GitHub · Docker · Firebase · Postman · VS Code · Vercel</sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <h4>AI &amp; Integrations</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Google_Gemini-AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white&labelColor=0A192F" alt="Google Gemini AI" />
+        <img src="https://img.shields.io/badge/Web_Speech_API-Voice-00B4D8?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0A192F" alt="Web Speech API" />
+        <img src="https://img.shields.io/badge/Cloudinary-Media-3448C5?style=flat-square&logo=cloudinary&logoColor=white&labelColor=0A192F" alt="Cloudinary" /><br />
+        <img src="https://img.shields.io/badge/BullMQ_%26_Redis-Queues-DC382D?style=flat-square&logo=redis&logoColor=white&labelColor=0A192F" alt="BullMQ and Redis" />
+        <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat-square&logo=prisma&logoColor=white&labelColor=0A192F" alt="Prisma" />
+        <img src="https://img.shields.io/badge/Firebase-Realtime-FFCA28?style=flat-square&logo=firebase&logoColor=white&labelColor=0A192F" alt="Firebase" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+| Layer | Technologies | Typical Use |
+| :--- | :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS | Responsive SPAs, SSR/App Router apps, animated UI systems |
+| **Backend** | Node.js, Express.js, PHP, REST APIs, Prisma ORM | Auth/OAuth flows, modular APIs, background job queues |
+| **Databases** | MongoDB, MongoDB Atlas, PostgreSQL, MySQL, Redis | Document &amp; relational modeling, caching, async processing |
+| **AI &amp; Services** | Google Gemini AI, Web Speech API, Tesseract OCR, Prompt Engineering, Cloudinary | Conversational AI, voice input, OCR &amp; cloud media storage |
+| **Tools &amp; Cloud** | Git, GitHub, Docker, Firebase, Postman, VS Code, Vercel | Version control, API testing, containerization, deployments |
+
+</details>
+
+<details>
+  <summary><b>Expand Education &amp; Training</b></summary>
+  <br />
 
 | Program | Institution / Organization | Status | Core Focus |
 | :--- | :--- | :---: | :--- |
@@ -260,16 +276,31 @@
 | **Full-Stack Web Development** | Connect Shiksha | Training | Responsive UI, backend services &amp; end-to-end apps |
 | **C / C++ Programming** | Sardar Patel University | Training | Core programming fundamentals &amp; problem solving |
 
+</details>
+
 <br />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,30:00B4D8,70:7928CA,100:0A192F&height=3" width="100%" alt="Divider" />
 <br />
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
+<!-- ==================== LIVE ANALYTICS & CONTRIBUTION SNAKE ==================== -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=42&text=GITHUB%20ANALYTICS&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" alt="GitHub Analytics" />
 </div>
 
 <br />
+
+<!-- CONTRIBUTION-SNAKE:START -->
+<!-- Uncomment the block below once the "Generate Contribution Snake" workflow creates the `output` branch:
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sejalsoni30/Sejalsoni30/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sejalsoni30/Sejalsoni30/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Sejalsoni30/Sejalsoni30/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+<br />
+-->
+<!-- CONTRIBUTION-SNAKE:END -->
 
 <div align="center">
   <p align="center">
@@ -302,25 +333,6 @@
     </picture>
   </p>
 </div>
-
-<br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,30:00B4D8,70:7928CA,100:0A192F&height=3" width="100%" alt="Divider" />
-<br />
-
-<!-- ==================== CURRENTLY FOCUSING ON ==================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,35:0077B5,70:00B4D8,100:7928CA&height=42&text=CURRENTLY%20WORKING%20ON&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" alt="Currently Working On" />
-</div>
-
-<br />
-
-| Area | What I'm Building &amp; Refining | Status |
-| :--- | :--- | :---: |
-| **Full-Stack Web Apps** | End-to-end production apps with Next.js, React, TypeScript &amp; Node.js | `ACTIVE` |
-| **AI-Powered Solutions** | Practical Gemini AI workflows, smart search &amp; automation features | `ACTIVE` |
-| **UI/UX Craft** | Fast, accessible interfaces with sharp motion and responsive layouts | `IN PROGRESS` |
-| **Backend Architecture** | Scalable REST APIs, caching, auth patterns &amp; background queues | `CONTINUOUS` |
-| **Emerging Tech** | Exploring cloud-native tooling and modern AI engineering patterns | `EXPLORING` |
 
 <br />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,30:00B4D8,70:7928CA,100:0A192F&height=3" width="100%" alt="Divider" />
