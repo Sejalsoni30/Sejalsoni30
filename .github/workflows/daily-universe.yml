@@ -1,0 +1,74 @@
+name: SEJAL.EXE Daily Universe
+
+on:
+  schedule:
+    # Runs daily at 18:35 UTC (00:05 IST)
+    - cron: "35 18 * * *"
+  workflow_dispatch:
+    inputs:
+      state_override:
+        description: "Optional state id override (e.g. OVERCLOCK, ECLIPSE_ANOMALY)"
+        required: false
+        type: string
+      force_rare:
+        description: "Force the rare ECLIPSE_ANOMALY state"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sejal-exe-writer
+  cancel-in-progress: false
+
+jobs:
+  universe:
+    name: Refresh Universe State & SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Pick daily universe state (never repeats yesterday)
+        env:
+          UNIVERSE_TZ: Asia/Kolkata
+          STATE_OVERRIDE: ${{ inputs.state_override }}
+          FORCE_RARE: ${{ inputs.force_rare && '1' || '0' }}
+        run: node scripts/build-universe.mjs
+
+      - name: Regenerate themed level SVGs
+        run: |
+          node scripts/generate-hero.mjs
+          node scripts/generate-identity.mjs
+          node scripts/generate-core.mjs
+          node scripts/generate-missions.mjs
+          node scripts/generate-pipeline.mjs
+          node scripts/generate-shutdown.mjs
+
+      - name: Refresh Live Signal from public GitHub API
+        env:
+          GH_USERNAME: Sejalsoni30
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-signal.mjs
+
+      - name: Render README dynamic blocks
+        run: node scripts/render-readme.mjs
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet assets/ data/ README.md; then
+            echo "Universe already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/universe-state.json data/signal-state.json README.md
+          git commit -m "chore(universe): daily SEJAL.EXE state refresh"
+          git pull --rebase origin main
+          git push origin main

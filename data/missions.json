@@ -1,0 +1,38 @@
+[
+  {
+    "code": "FILE-01",
+    "classification": "LLM SECURITY",
+    "name": "GuardRail-Gate",
+    "problem": "LLMs, RAG pipelines, and tool-using agents are exposed to prompt injection, jailbreaks, and data exfiltration.",
+    "built": "Multi-layer firewall inspecting inbound inputs and outbound JSON/SSE responses with allow, flag, sanitize, or block policies (fail-closed default).",
+    "stack": ["Python 3.12+", "LLM Security", "SSE", "Gemini / Upstream LLMs"],
+    "repoUrl": "https://github.com/Sejalsoni30/GuardRail-Gate",
+    "demoUrl": "https://guard-rail-gate.vercel.app",
+    "accent": "#EC4899",
+    "secondary": "#7C3AED"
+  },
+  {
+    "code": "FILE-02",
+    "classification": "REQUIREMENTS AI",
+    "name": "BRIEFREADY",
+    "problem": "Vague, unstructured client emails and chats turn unverified assumptions into scope drift before development starts.",
+    "built": "9-stage Gemini pipeline with SSE streaming, verbatim-quote Evidence Gate, ambiguity and contradiction detection, and editable Markdown/JSON export.",
+    "stack": ["TypeScript", "React 19", "Express", "Google Gemini", "Zod"],
+    "repoUrl": "https://github.com/Sejalsoni30/BRIEFREADY",
+    "demoUrl": "https://frontend-19dh.vercel.app",
+    "accent": "#3B82F6",
+    "secondary": "#06B6D4"
+  },
+  {
+    "code": "FILE-03",
+    "classification": "FULL-STACK AI",
+    "name": "ShopSmart-Ai",
+    "problem": "Finding and comparing products from natural-language needs and budgets takes slow manual searching across filters.",
+    "built": "Conversational shopping assistant using Gemini for context memory, category/price/rating filters, 4-product comparison, and a Demo Catalog fallback.",
+    "stack": ["React", "Vite", "Node.js", "Express", "Google Gemini"],
+    "repoUrl": "https://github.com/Sejalsoni30/ShopSmart-Ai",
+    "demoUrl": "https://shop-smart-ai-murex.vercel.app/",
+    "accent": "#7C3AED",
+    "secondary": "#06B6D4"
+  }
+]

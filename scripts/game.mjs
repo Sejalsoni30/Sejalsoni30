@@ -6,7 +6,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 
 const USERNAME_RE = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$/;
-const GUESS_TITLE_RE = /^\[Guess the Bug\]\s*Puzzle\s*#(\d{1,3})\s*:\s*([ABC])\b/i;
+const GUESS_TITLE_RE = /^\[(?:Beat the AI|Guess the Bug)\]\s*Puzzle\s*#(\d{1,3})\s*:\s*([ABC])\b/i;
+const GUESS_ID_RE = /^\[(?:Beat the AI|Guess the Bug)\]\s*Puzzle\s*#(\d{1,3})\b/i;
 const GUESS_BODY_RE = /answer\s*:\s*([ABC])\b/i;
 
 function isValidUsername(login) {
@@ -24,8 +25,7 @@ function parseGuess(title, body, maxPuzzleId) {
     }
   }
 
-  // Fallback: puzzle id in title + "Answer: A/B/C" in body
-  const idMatch = /^\[Guess the Bug\]\s*Puzzle\s*#(\d{1,3})\b/i.exec(safeTitle);
+  const idMatch = GUESS_ID_RE.exec(safeTitle);
   const safeBody = String(body ?? "").slice(0, 500);
   const bodyMatch = GUESS_BODY_RE.exec(safeBody);
   if (idMatch && bodyMatch) {
@@ -55,11 +55,13 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
   const labels = Array.isArray(issue.labels)
     ? issue.labels.map((l) => String(l?.name || "").toLowerCase())
     : [];
-  const title = String(issue.title ?? "");
+  const title = String(issue.title ?? "").trim();
   const isGameIssue =
-    labels.includes("bug-game") || /^\[Guess the Bug\]/i.test(title.trim());
+    labels.includes("beat-the-ai") ||
+    labels.includes("bug-game") ||
+    /^\[(?:Beat the AI|Guess the Bug)\]/i.test(title);
   if (!isGameIssue) {
-    return { action: "ignore", reason: "Not a Guess the Bug issue" };
+    return { action: "ignore", reason: "Not a Beat the AI issue" };
   }
 
   const rawLogin = String(issue.user?.login ?? "");
@@ -68,7 +70,7 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
       action: "reply_and_close",
       issueNumber,
       stateChanged: false,
-      comment: "Thanks for trying **Guess the Bug**, but I couldn't validate your GitHub handle. Closing this issue.",
+      comment: "Thanks for challenging **SEJAL.EXE**, but I couldn't validate your GitHub handle. Closing this issue.",
     };
   }
 
@@ -80,10 +82,10 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
       issueNumber,
       stateChanged: false,
       comment: [
-        `Hey @${rawLogin}! I couldn't parse your guess.`,
+        `Hey @${rawLogin}! I couldn't parse your answer.`,
         ``,
-        `Please use the pre-filled **A / B / C** links on the profile README for **Puzzle #${currentPuzzleId}**, or title your issue:`,
-        `\`[Guess the Bug] Puzzle #${currentPuzzleId}: A\``,
+        `Use the pre-filled **A / B / C** links under **Level 06: Beat the AI** on the profile README, or title your issue:`,
+        `\`[Beat the AI] Puzzle #${currentPuzzleId}: A\``,
       ].join("\n"),
     };
   }
@@ -94,7 +96,7 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
       action: "reply_and_close",
       issueNumber,
       stateChanged: false,
-      comment: `Hey @${rawLogin}! Puzzle #${guess.puzzleId} doesn't exist. The active puzzle is **#${currentPuzzleId}**.`,
+      comment: `Hey @${rawLogin}! Puzzle #${guess.puzzleId} doesn't exist. Active challenge: **#${currentPuzzleId}**.`,
     };
   }
 
@@ -104,9 +106,9 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
       issueNumber,
       stateChanged: false,
       comment: [
-        `Hey @${rawLogin}! Someone already cracked **Puzzle #${guess.puzzleId}** (*${puzzle.title}*).`,
+        `Hey @${rawLogin}! **Puzzle #${guess.puzzleId}** (*${puzzle.title}*) was already defeated.`,
         ``,
-        `The active challenge is now **Puzzle #${currentPuzzleId}** — head back to the profile README and give it a shot!`,
+        `**SEJAL.EXE** has loaded **Puzzle #${currentPuzzleId}** — head back to the profile README and take a swing!`,
       ].join("\n"),
     };
   }
@@ -117,14 +119,13 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
       issueNumber,
       stateChanged: false,
       comment: [
-        `Nice try, @${rawLogin}! **Option ${guess.choice}** isn't the bug in **Puzzle #${puzzle.id}** (*${puzzle.title}*).`,
+        `System defended, @${rawLogin}! **Option ${guess.choice}** isn't the bug in **Puzzle #${puzzle.id}** (*${puzzle.title}*).`,
         ``,
-        `No points deducted — head back to the profile README and try another option!`,
+        `No points lost — head back to the profile README and try another option!`,
       ].join("\n"),
     };
   }
 
-  // First valid solver wins the puzzle, gets +1, and advances the game!
   const nextPuzzleId = (currentPuzzleId % puzzles.length) + 1;
   const nextLeaderboard = { ...(state.leaderboard || {}) };
   nextLeaderboard[rawLogin] = (Number(nextLeaderboard[rawLogin]) || 0) + 1;
@@ -142,7 +143,7 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
     totalSolved: (Number(state.totalSolved) || 0) + 1,
     solvedPuzzles,
     leaderboard: nextLeaderboard,
-    lastActivity: `${rawLogin} solved #${puzzle.id} on ${nowIso.slice(0, 10)}`,
+    lastActivity: `${rawLogin} cleared #${puzzle.id} on ${nowIso.slice(0, 10)}`,
   };
 
   return {
@@ -151,11 +152,11 @@ export function evaluateSubmission({ event, puzzles, state, nowIso = new Date().
     stateChanged: true,
     nextState,
     comment: [
-      `Spot on, @${rawLogin}! **Option ${puzzle.answer}** is correct for **Puzzle #${puzzle.id}** (*${puzzle.title}*).`,
+      `You beat **SEJAL.EXE**, @${rawLogin}! **Option ${puzzle.answer}** is correct for **Puzzle #${puzzle.id}** (*${puzzle.title}*).`,
       ``,
       `> **Why:** ${puzzle.explanation}`,
       ``,
-      `You earned **+1 point** (total: **${nextLeaderboard[rawLogin]}**).`,
+      `Score updated: **+1** (total: **${nextLeaderboard[rawLogin]}**).`,
       `**Puzzle #${nextPuzzleId}** is now live on the profile README!`,
     ].join("\n"),
   };
@@ -165,7 +166,7 @@ async function githubRequest(endpoint, token, options = {}) {
   const res = await fetch(`https://api.github.com${endpoint}`, {
     ...options,
     headers: {
-      "User-Agent": "Sejalsoni30-bug-game-bot",
+      "User-Agent": "Sejalsoni30-sejal-exe-game",
       Accept: "application/vnd.github+json",
       Authorization: `Bearer ${token}`,
       "Content-Type": "application/json",
@@ -192,7 +193,6 @@ async function main() {
 
   const result = evaluateSubmission({ event, puzzles, state });
   console.log(`Decision: ${result.action}${result.reason ? ` (${result.reason})` : ""}`);
-
   if (result.action === "ignore") return;
 
   if (result.stateChanged && !dryRun) {
@@ -202,10 +202,6 @@ async function main() {
   if (dryRun) {
     console.log("--- DRY RUN COMMENT ---");
     console.log(result.comment);
-    if (result.stateChanged) {
-      console.log("--- DRY RUN NEXT STATE ---");
-      console.log(JSON.stringify(result.nextState, null, 2));
-    }
     return;
   }
 

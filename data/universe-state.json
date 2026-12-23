@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-23",
+  "timeZone": "Asia/Kolkata",
+  "previousId": null,
+  "id": "NIGHT_SHIP",
+  "label": "NIGHT SHIP",
+  "mood": "late-night polish",
+  "accent": "#3B82F6",
+  "secondary": "#7C3AED",
+  "heroMessage": "Midnight navy screens, crisp diffs, and clean previews.",
+  "quote": "One more test before calling it a night.",
+  "rare": false
+}

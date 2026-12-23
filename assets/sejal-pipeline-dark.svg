@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Level 04 Build Pipeline: Idea, Prompt, Code, Test, Ship">
+  <defs>
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="28%" stop-color="#06B6D4" />
+      <stop offset="56%" stop-color="#7C3AED" />
+      <stop offset="82%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <clipPath id="plClip"><rect x="1.5" y="1.5" width="897" height="157" rx="14" /></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .hdr { font-size: 11.5px; font-weight: 700; fill: #94A3B8; letter-spacing: 0.9px; }
+    .step { font-size: 9.5px; font-weight: 800; letter-spacing: 0.5px; }
+    .sub { font-size: 10px; fill: #94A3B8; }
+    .packet { animation: travel 5s linear infinite; }
+    @keyframes travel {
+      0% { transform: translateX(110px); opacity: 0; }
+      6% { opacity: 1; }
+      94% { opacity: 1; }
+      100% { transform: translateX(790px); opacity: 0; }
+    }
+    .lit0 { animation: lit0 5s ease-in-out infinite; }
+    @keyframes lit0 { 0%, 0% { opacity: 0.12; } 7% { opacity: 1; } 18%, 100% { opacity: 0.12; } }
+    .lit1 { animation: lit1 5s ease-in-out infinite; }
+    @keyframes lit1 { 0%, 20% { opacity: 0.12; } 27% { opacity: 1; } 38%, 100% { opacity: 0.12; } }
+    .lit2 { animation: lit2 5s ease-in-out infinite; }
+    @keyframes lit2 { 0%, 40% { opacity: 0.12; } 47% { opacity: 1; } 58%, 100% { opacity: 0.12; } }
+    .lit3 { animation: lit3 5s ease-in-out infinite; }
+    @keyframes lit3 { 0%, 60% { opacity: 0.12; } 67% { opacity: 1; } 78%, 100% { opacity: 0.12; } }
+    .lit4 { animation: lit4 5s ease-in-out infinite; }
+    @keyframes lit4 { 0%, 80% { opacity: 0.12; } 87% { opacity: 1; } 98%, 100% { opacity: 0.12; } }
+    @media (prefers-reduced-motion: reduce) {
+      .packet, .lit0, .lit1, .lit2, .lit3, .lit4 { animation: none; }
+      .packet { display: none; }
+    }
+  </style>
+  <g clip-path="url(#plClip)">
+    <rect x="0" y="0" width="900" height="160" fill="#080D1C" />
+    <rect x="0" y="0" width="900" height="3" fill="url(#pipeGrad)" />
+    <text x="26" y="30" class="mono hdr">LEVEL 04 // BUILD PIPELINE — IDEA TO PRODUCTION</text>
+    <text x="874" y="30" text-anchor="end" class="mono hdr">CONTINUOUS LOOP</text>
+
+    <!-- Connector track -->
+    <line x1="110" y1="92" x2="790" y2="92" stroke="#1E293B" stroke-width="4" stroke-linecap="round" />
+    <line x1="110" y1="92" x2="790" y2="92" stroke="url(#pipeGrad)" stroke-width="2" stroke-dasharray="8 8" stroke-linecap="round" />
+
+    <!-- Traveling glowing packet -->
+    <g class="packet">
+      <circle cx="0" cy="92" r="11" fill="#06B6D4" fill-opacity="0.32" />
+      <circle cx="0" cy="92" r="5.5" fill="#EC4899" stroke="#FFFFFF" stroke-width="1.5" />
+    </g>
+
+    <g>
+      <circle cx="110" cy="92" r="28" fill="#3B82F6" fill-opacity="0.16" class="lit0" />
+      <circle cx="110" cy="92" r="21" fill="#0F172A" stroke="#3B82F6" stroke-width="2.2" />
+      <text x="110" y="96" text-anchor="middle" class="mono step" fill="#F8FAFC">IDEA</text>
+      <text x="110" y="133" text-anchor="middle" class="mono sub">scope</text>
+    </g><!-- lit 0-8-20 -->
+    <g>
+      <circle cx="280" cy="92" r="28" fill="#06B6D4" fill-opacity="0.16" class="lit1" />
+      <circle cx="280" cy="92" r="21" fill="#0F172A" stroke="#06B6D4" stroke-width="2.2" />
+      <text x="280" y="96" text-anchor="middle" class="mono step" fill="#F8FAFC">PROMPT</text>
+      <text x="280" y="133" text-anchor="middle" class="mono sub">gemini</text>
+    </g><!-- lit 20-28-40 -->
+    <g>
+      <circle cx="450" cy="92" r="28" fill="#7C3AED" fill-opacity="0.16" class="lit2" />
+      <circle cx="450" cy="92" r="21" fill="#0F172A" stroke="#7C3AED" stroke-width="2.2" />
+      <text x="450" y="96" text-anchor="middle" class="mono step" fill="#F8FAFC">CODE</text>
+      <text x="450" y="133" text-anchor="middle" class="mono sub">ts/mern</text>
+    </g><!-- lit 40-48-60 -->
+    <g>
+      <circle cx="620" cy="92" r="28" fill="#EC4899" fill-opacity="0.16" class="lit3" />
+      <circle cx="620" cy="92" r="21" fill="#0F172A" stroke="#EC4899" stroke-width="2.2" />
+      <text x="620" y="96" text-anchor="middle" class="mono step" fill="#F8FAFC">TEST</text>
+      <text x="620" y="133" text-anchor="middle" class="mono sub">verify</text>
+    </g><!-- lit 60-68-80 -->
+    <g>
+      <circle cx="790" cy="92" r="28" fill="#38BDF8" fill-opacity="0.16" class="lit4" />
+      <circle cx="790" cy="92" r="21" fill="#0F172A" stroke="#38BDF8" stroke-width="2.2" />
+      <text x="790" y="96" text-anchor="middle" class="mono step" fill="#F8FAFC">SHIP</text>
+      <text x="790" y="133" text-anchor="middle" class="mono sub">deploy</text>
+    </g><!-- lit 80-88-100 -->
+  </g>
+  <rect x="1.5" y="1.5" width="897" height="157" rx="14" fill="none" stroke="#1E2D52" stroke-width="1.5" />
+</svg>

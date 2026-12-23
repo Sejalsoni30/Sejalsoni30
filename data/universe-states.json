@@ -1,0 +1,132 @@
+[
+  {
+    "id": "OVERCLOCK",
+    "label": "OVERCLOCK",
+    "mood": "high-velocity shipping",
+    "accent": "#3B82F6",
+    "secondary": "#06B6D4",
+    "heroMessage": "Turning sharp ideas into deployed software before the coffee cools.",
+    "quote": "Ship small. Measure honestly. Iterate twice as fast.",
+    "rare": false
+  },
+  {
+    "id": "DEEP_ORBIT",
+    "label": "DEEP ORBIT",
+    "mood": "systems architecture focus",
+    "accent": "#7C3AED",
+    "secondary": "#3B82F6",
+    "heroMessage": "Zooming out to draw clean boundaries before writing line one.",
+    "quote": "Good architecture makes hard changes feel boring.",
+    "rare": false
+  },
+  {
+    "id": "QUIET_BUILD",
+    "label": "QUIET BUILD",
+    "mood": "heads-down engineering",
+    "accent": "#06B6D4",
+    "secondary": "#3B82F6",
+    "heroMessage": "Quiet terminal. Focused mind. Steady commits.",
+    "quote": "Silence, strict types, and zero flaky tests.",
+    "rare": false
+  },
+  {
+    "id": "NEON_DEBUG",
+    "label": "NEON DEBUG",
+    "mood": "root-cause hunting",
+    "accent": "#EC4899",
+    "secondary": "#7C3AED",
+    "heroMessage": "Tracing one stubborn edge case all the way down to the wire.",
+    "quote": "Every bug tells the truth once you read the logs.",
+    "rare": false
+  },
+  {
+    "id": "GEMINI_SYNC",
+    "label": "GEMINI SYNC",
+    "mood": "structured AI pipelines",
+    "accent": "#7C3AED",
+    "secondary": "#06B6D4",
+    "heroMessage": "Wiring Google Gemini into real apps with strict schemas and guardrails.",
+    "quote": "Treat prompts like contracts, not guesses.",
+    "rare": false
+  },
+  {
+    "id": "ZERO_LATENCY",
+    "label": "ZERO LATENCY",
+    "mood": "performance tuning",
+    "accent": "#06B6D4",
+    "secondary": "#EC4899",
+    "heroMessage": "Trimming round-trips, payloads, and wasted re-renders.",
+    "quote": "Fast interfaces earn trust in the first second.",
+    "rare": false
+  },
+  {
+    "id": "NIGHT_SHIP",
+    "label": "NIGHT SHIP",
+    "mood": "late-night polish",
+    "accent": "#3B82F6",
+    "secondary": "#7C3AED",
+    "heroMessage": "Midnight navy screens, crisp diffs, and clean previews.",
+    "quote": "One more test before calling it a night.",
+    "rare": false
+  },
+  {
+    "id": "CLEAN_DIFF",
+    "label": "CLEAN DIFF",
+    "mood": "refactoring & clarity",
+    "accent": "#06B6D4",
+    "secondary": "#3B82F6",
+    "heroMessage": "Deleting fragile code and keeping the surface area tiny.",
+    "quote": "Clarity beats cleverness every single deploy.",
+    "rare": false
+  },
+  {
+    "id": "SYSTEM_CALM",
+    "label": "SYSTEM CALM",
+    "mood": "observability & checks",
+    "accent": "#3B82F6",
+    "secondary": "#06B6D4",
+    "heroMessage": "Green pipelines, explicit errors, and predictable deploys.",
+    "quote": "Boring production is the highest compliment.",
+    "rare": false
+  },
+  {
+    "id": "SIGNAL_BOOST",
+    "label": "SIGNAL BOOST",
+    "mood": "shipping live demos",
+    "accent": "#EC4899",
+    "secondary": "#06B6D4",
+    "heroMessage": "Putting real tools behind real URLs anyone can test right now.",
+    "quote": "A live link speaks louder than a slide deck.",
+    "rare": false
+  },
+  {
+    "id": "HARDENING",
+    "label": "HARDENING",
+    "mood": "security & guardrails",
+    "accent": "#7C3AED",
+    "secondary": "#EC4899",
+    "heroMessage": "Validating untrusted inputs at the boundary and failing closed.",
+    "quote": "Defense in depth starts with simple, strict rules.",
+    "rare": false
+  },
+  {
+    "id": "FLOW_STATE",
+    "label": "FLOW STATE",
+    "mood": "full-stack synthesis",
+    "accent": "#06B6D4",
+    "secondary": "#7C3AED",
+    "heroMessage": "Bridging frontend craft, resilient APIs, and practical AI.",
+    "quote": "Build things that solve a real problem cleanly.",
+    "rare": false
+  },
+  {
+    "id": "ECLIPSE_ANOMALY",
+    "label": "ECLIPSE ANOMALY",
+    "mood": "rare universe alignment",
+    "accent": "#EC4899",
+    "secondary": "#06B6D4",
+    "heroMessage": "Rare signal detected — blue, violet, and pink synced in orbit.",
+    "quote": "Curiosity found a hidden orbit. Enjoy the rare boot.",
+    "rare": true
+  }
+]
