@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "timeZone": "Asia/Kolkata",
-  "previousId": null,
-  "id": "NIGHT_SHIP",
-  "label": "NIGHT SHIP",
-  "mood": "late-night polish",
-  "accent": "#3B82F6",
-  "secondary": "#7C3AED",
-  "heroMessage": "Midnight navy screens, crisp diffs, and clean previews.",
-  "quote": "One more test before calling it a night.",
+  "previousId": "NIGHT_SHIP",
+  "id": "SIGNAL_BOOST",
+  "label": "SIGNAL BOOST",
+  "mood": "shipping live demos",
+  "accent": "#EC4899",
+  "secondary": "#06B6D4",
+  "heroMessage": "Putting real tools behind real URLs anyone can test right now.",
+  "quote": "A live link speaks louder than a slide deck.",
   "rare": false
 }

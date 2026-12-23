@@ -21,40 +21,40 @@
   <g clip-path="url(#sigClip)">
     <rect x="0" y="0" width="900" height="194" fill="#080D1C" />
     <rect x="0" y="0" width="900" height="3" fill="url(#sigGrad)" />
-    <circle cx="28" cy="27" r="4.5" fill="#3B82F6" class="pulse" />
+    <circle cx="28" cy="27" r="4.5" fill="#EC4899" class="pulse" />
     <text x="42" y="31" class="mono hdr">LEVEL 08 // LIVE SIGNAL — RECENT PUBLIC ACTIVITY</text>
-    <text x="878" y="31" text-anchor="end" class="mono hdr">38 PUBLIC REPOS · SYNC 2026-12-23</text>
+    <text x="878" y="31" text-anchor="end" class="mono hdr">38 PUBLIC REPOS · SYNC 2026-12-24</text>
     <g>
       <rect x="22" y="54" width="422" height="46" rx="10" fill="#0F172A" stroke="#1E2D52" stroke-width="1" />
       <circle cx="40" cy="77" r="4.5" fill="#06B6D4" class="pulse" style="animation-delay:0.0s" />
-      <text x="54" y="74" class="mono repo">ShikshaLoop-</text>
-      <text x="54" y="90" class="mono meta">JavaScript · pushed 2026-12-22</text>
+      <text x="54" y="74" class="mono repo">Sejal-Portfolio</text>
+      <text x="54" y="90" class="mono meta">JavaScript · pushed 2026-12-23</text>
       <rect x="378" y="67" width="50" height="20" rx="10" fill="#06B6D4" fill-opacity="0.16" stroke="#06B6D4" stroke-opacity="0.5" stroke-width="1" />
       <text x="403" y="81" text-anchor="middle" class="mono chip" fill="#06B6D4">LIVE</text>
     </g>
     <g>
       <rect x="456" y="54" width="422" height="46" rx="10" fill="#0F172A" stroke="#1E2D52" stroke-width="1" />
       <circle cx="474" cy="77" r="4.5" fill="#3B82F6" class="pulse" style="animation-delay:0.4s" />
-      <text x="488" y="74" class="mono repo">BRIEFREADY</text>
-      <text x="488" y="90" class="mono meta">TypeScript · pushed 2026-12-22</text>
+      <text x="488" y="74" class="mono repo">Blinkit</text>
+      <text x="488" y="90" class="mono meta">TypeScript · pushed 2026-12-23</text>
       <rect x="812" y="67" width="50" height="20" rx="10" fill="#3B82F6" fill-opacity="0.16" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1" />
       <text x="837" y="81" text-anchor="middle" class="mono chip" fill="#3B82F6">LIVE</text>
     </g>
     <g>
       <rect x="22" y="110" width="422" height="46" rx="10" fill="#0F172A" stroke="#1E2D52" stroke-width="1" />
       <circle cx="40" cy="133" r="4.5" fill="#7C3AED" class="pulse" style="animation-delay:0.8s" />
-      <text x="54" y="130" class="mono repo">Sejal-Portfolio</text>
-      <text x="54" y="146" class="mono meta">JavaScript · pushed 2026-12-21</text>
+      <text x="54" y="130" class="mono repo">ShikshaLoop-</text>
+      <text x="54" y="146" class="mono meta">JavaScript · pushed 2026-12-22</text>
       <rect x="378" y="123" width="50" height="20" rx="10" fill="#7C3AED" fill-opacity="0.16" stroke="#7C3AED" stroke-opacity="0.5" stroke-width="1" />
       <text x="403" y="137" text-anchor="middle" class="mono chip" fill="#7C3AED">LIVE</text>
     </g>
     <g>
       <rect x="456" y="110" width="422" height="46" rx="10" fill="#0F172A" stroke="#1E2D52" stroke-width="1" />
       <circle cx="474" cy="133" r="4.5" fill="#EC4899" class="pulse" style="animation-delay:1.2s" />
-      <text x="488" y="130" class="mono repo">VeriScope</text>
-      <text x="488" y="146" class="mono meta">Python · pushed 2026-12-21</text>
+      <text x="488" y="130" class="mono repo">BRIEFREADY</text>
+      <text x="488" y="146" class="mono meta">TypeScript · pushed 2026-12-22</text>
       <rect x="812" y="123" width="50" height="20" rx="10" fill="#EC4899" fill-opacity="0.16" stroke="#EC4899" stroke-opacity="0.5" stroke-width="1" />
-      <text x="837" y="137" text-anchor="middle" class="mono chip" fill="#EC4899">REPO</text>
+      <text x="837" y="137" text-anchor="middle" class="mono chip" fill="#EC4899">LIVE</text>
     </g>
     <text x="22" y="179" class="mono foot">signal source: github rest api (public non-fork owner repos) · auto-refreshed daily</text>
   </g>
