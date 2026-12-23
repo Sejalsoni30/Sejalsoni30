@@ -1,0 +1,10 @@
+{
+  "username": "Sejalsoni30",
+  "timeZone": "Asia/Kolkata",
+  "count": 3,
+  "includeForks": false,
+  "includeArchived": false,
+  "preferWithHomepage": true,
+  "excludeRepos": ["Sejalsoni30"],
+  "ignoreDescriptions": ["LIVE NOW"]
+}

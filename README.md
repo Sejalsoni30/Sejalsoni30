@@ -7,9 +7,9 @@
     <td width="58%" valign="middle">
       <h1>Sejal Soni</h1>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2600&pause=1000&color=38BDF8&vCenter=true&width=460&height=36&lines=Full-Stack+Developer;AI+%26+GenAI+Builder;Open+for+Remote+Software+Engineer+Roles" />
-        <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2600&pause=1000&color=0284C7&vCenter=true&width=460&height=36&lines=Full-Stack+Developer;AI+%26+GenAI+Builder;Open+for+Remote+Software+Engineer+Roles" />
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2600&pause=1000&color=0284C7&vCenter=true&width=460&height=36&lines=Full-Stack+Developer;AI+%26+GenAI+Builder;Open+for+Remote+Software+Engineer+Roles" alt="Typing animation: Full-Stack Developer, AI & GenAI Builder, Open for Remote Software Engineer Roles" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
+        <img src="./assets/typing-dark.svg" width="460" alt="Full-Stack Developer · AI & GenAI Builder · Open for Remote Software Engineer Roles" />
       </picture>
       <p>
         B.Tech CS graduate from Balaghat, India building full-stack web apps and practical AI tools with TypeScript, the MERN stack, and Google Gemini.
@@ -25,7 +25,18 @@
 </table>
 
 <br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,25:2563EB,50:06B6D4,75:7C3AED,100:EC4899&height=3" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Gradient divider" />
+<br />
+
+<!-- ==================== TODAY'S MODE (DAILY ANIMATED SVG) ==================== -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mode-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mode-light.svg" />
+    <img src="./assets/mode-dark.svg" width="100%" alt="Today's mode terminal card" />
+  </picture>
+</div>
+
 <br />
 
 <!-- ==================== LIVE CONTRIBUTION SNAKE (ADAPTIVE) ==================== -->
@@ -39,150 +50,83 @@
 
 <br />
 
-<!-- ==================== SIDE-BY-SIDE: STATS & CURRENTLY BUILDING ==================== -->
-<table width="100%" border="0" cellspacing="0" cellpadding="8">
-  <tr>
-    <td width="52%" align="center" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Sejalsoni30&show_icons=true&hide=issues&bg_color=0F172A&border_color=334155&title_color=38BDF8&text_color=E2E8F0&icon_color=A855F7&ring_color=22D3EE" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Sejalsoni30&show_icons=true&hide=issues&bg_color=FFFFFF&border_color=CBD5E1&title_color=0284C7&text_color=1E293B&icon_color=7C3AED&ring_color=0EA5E9" />
-        <img src="https://github-readme-stats.vercel.app/api?username=Sejalsoni30&show_icons=true&hide=issues&bg_color=0F172A&border_color=334155&title_color=38BDF8&text_color=E2E8F0&icon_color=A855F7&ring_color=22D3EE" width="100%" alt="GitHub Stats" />
-      </picture>
-      <br /><br />
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Sejalsoni30&background=0F172A&border=334155&stroke=1E293B&ring=22D3EE&fire=F472B6&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" />
-        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Sejalsoni30&background=FFFFFF&border=CBD5E1&stroke=E2E8F0&ring=0EA5E9&fire=EC4899&currStreakNum=0F172A&sideNums=1E293B&currStreakLabel=0284C7&sideLabels=475569&dates=475569" />
-        <img src="https://streak-stats.demolab.com/?user=Sejalsoni30&background=0F172A&border=334155&stroke=1E293B&ring=22D3EE&fire=F472B6&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" width="100%" alt="GitHub Streak" />
-      </picture>
-    </td>
-    <td width="48%" valign="top">
-      <h3>Currently Building &amp; Focus</h3>
-      <!-- CURRENTLY-BUILDING:START -->
-<p>
-  <strong><a href="https://github.com/Sejalsoni30/BRIEFREADY">BRIEFREADY</a></strong> &nbsp;·&nbsp; <code>TypeScript</code><br />
-  <sub>Active project under development.</sub><br />
-  <sub>Updated 2026-12-22 · <a href="https://frontend-19dh.vercel.app">Live ↗</a></sub>
-</p>
-<p>
-  <strong><a href="https://github.com/Sejalsoni30/Sejal-Portfolio">Sejal-Portfolio</a></strong> &nbsp;·&nbsp; <code>JavaScript</code><br />
-  <sub>Interactive Full-Stack &amp; AI portfolio built with Vanilla JS, Canvas 2D star map, and 12…</sub><br />
-  <sub>Updated 2026-12-21 · <a href="https://sejalsoni.xyz">Live ↗</a></sub>
-</p>
-<p>
-  <strong><a href="https://github.com/Sejalsoni30/VeriScope">VeriScope</a></strong> &nbsp;·&nbsp; <code>Python</code><br />
-  <sub>Active project under development.</sub><br />
-  <sub>Updated 2026-12-21</sub>
-</p>
-<sub>Auto-synced daily via GitHub Actions · 2026-12-22 UTC</sub>
-<!-- CURRENTLY-BUILDING:END -->
-      <p><sub><strong>Current Focus:</strong> Shipping full-stack TypeScript &amp; GenAI products · Open for remote engineering roles.</sub></p>
-    </td>
-  </tr>
-</table>
+<!-- ==================== REPO-GENERATED GITHUB SNAPSHOT ==================== -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-dark.svg" width="460" alt="GitHub snapshot stats for Sejalsoni30" />
+  </picture>
+</div>
 
 <br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,25:2563EB,50:06B6D4,75:7C3AED,100:EC4899&height=3" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Gradient divider" />
 <br />
 
-<!-- ==================== FEATURED PROJECTS (2-COLUMN GRID) ==================== -->
-## Featured Projects
+<!-- ==================== WEEKLY ROTATING PROJECTS ==================== -->
+## This Week's Projects
 
+<!-- ROTATING-PROJECTS:START -->
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://frontend-wheat-six-38.vercel.app"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:1D4ED8,100:06B6D4&height=80&text=SkyGuard%20AI&fontSize=36&fontColor=FFFFFF" width="100%" alt="SkyGuard AI" /></a>
-      <p><img src="https://img.shields.io/badge/LIVE-Multi--Cloud-06B6D4?style=flat-square&labelColor=10B981" alt="Live Multi-Cloud" /></p>
-      <p>Unifies Google Drive, Dropbox, OneDrive, and GitHub into one dashboard with duplicate detection and async sync.</p>
-      <p><sub><code>Next.js</code> <code>TypeScript</code> <code>Node.js</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Redis</code></sub></p>
-      <p>
-        <a href="https://frontend-wheat-six-38.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&labelColor=0F172A" alt="SkyGuard AI Live Demo" /></a>
-        <a href="https://github.com/Sejalsoni30/SkyGuard_AI"><img src="https://img.shields.io/badge/GitHub-Source-1D4ED8?style=flat-square&logo=github&logoColor=white&labelColor=0F172A" alt="SkyGuard AI GitHub" /></a>
-      </p>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Sejalsoni30/DigiKhata"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg" /><img src="./assets/project-1-dark.svg" width="100%" alt="DigiKhata" /></picture></a>
+      <p><sub>Public Python project with a live deployment.</sub></p>
+      <p><sub><code>Python</code><br /><a href="https://digikhata-tan.vercel.app/">Live Demo ↗</a> · <a href="https://github.com/Sejalsoni30/DigiKhata">Source ↗</a></sub></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://shop-smart-ai-murex.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:0891B2,100:10B981&height=80&text=ShopSmart%20AI&fontSize=36&fontColor=FFFFFF" width="100%" alt="ShopSmart AI" /></a>
-      <p><img src="https://img.shields.io/badge/LIVE-Gemini_AI-0891B2?style=flat-square&labelColor=10B981" alt="Live Gemini AI" /></p>
-      <p>Turns natural-language budgets and requirements into side-by-side product comparisons powered by Gemini AI.</p>
-      <p><sub><code>React</code> <code>Vite</code> <code>Node.js</code> <code>Express</code> <code>Gemini AI</code></sub></p>
-      <p>
-        <a href="https://shop-smart-ai-murex.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-059669?style=flat-square&labelColor=0F172A" alt="ShopSmart AI Live Demo" /></a>
-        <a href="https://github.com/Sejalsoni30/ShopSmart-Ai"><img src="https://img.shields.io/badge/GitHub-Source-0891B2?style=flat-square&logo=github&logoColor=white&labelColor=0F172A" alt="ShopSmart AI GitHub" /></a>
-      </p>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Sejalsoni30/ShikshaLoop-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg" /><img src="./assets/project-2-dark.svg" width="100%" alt="ShikshaLoop-" /></picture></a>
+      <p><sub>Public JavaScript project with a live deployment.</sub></p>
+      <p><sub><code>JavaScript</code><br /><a href="https://client-4j1d-git-main-sejalsoni30s-projects.vercel.app/">Live Demo ↗</a> · <a href="https://github.com/Sejalsoni30/ShikshaLoop-">Source ↗</a></sub></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://vision-ai-video-editor.vercel.app"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:7C3AED,100:EC4899&height=80&text=VisionAI&fontSize=36&fontColor=FFFFFF" width="100%" alt="VisionAI" /></a>
-      <p><img src="https://img.shields.io/badge/LIVE-Video_Studio-EC4899?style=flat-square&labelColor=10B981" alt="Live Video Studio" /></p>
-      <p>Delivers a dark multi-panel browser video studio with Framer Motion transitions and Cloudinary media storage.</p>
-      <p><sub><code>React</code> <code>Tailwind</code> <code>Redux</code> <code>Framer Motion</code> <code>Node.js</code> <code>Cloudinary</code></sub></p>
-      <p>
-        <a href="https://vision-ai-video-editor.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-DB2777?style=flat-square&labelColor=0F172A" alt="VisionAI Live Demo" /></a>
-        <a href="https://github.com/Sejalsoni30/VisionAI-Video-Editor"><img src="https://img.shields.io/badge/GitHub-Source-7C3AED?style=flat-square&logo=github&logoColor=white&labelColor=0F172A" alt="VisionAI GitHub" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://quiz-war-livid.vercel.app"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:4F46E5,100:F97316&height=80&text=QuizWar&fontSize=36&fontColor=FFFFFF" width="100%" alt="QuizWar" /></a>
-      <p><img src="https://img.shields.io/badge/LIVE-Quiz_Platform-F97316?style=flat-square&labelColor=10B981" alt="Live Quiz Platform" /></p>
-      <p>Runs real-time interactive quiz flows with Firebase persistence, Zustand state, and Recharts score analytics.</p>
-      <p><sub><code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> <code>Zustand</code> <code>Recharts</code></sub></p>
-      <p>
-        <a href="https://quiz-war-livid.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-EA580C?style=flat-square&labelColor=0F172A" alt="QuizWar Live Demo" /></a>
-        <a href="https://github.com/Sejalsoni30/QuizWar"><img src="https://img.shields.io/badge/GitHub-Source-4F46E5?style=flat-square&logo=github&logoColor=white&labelColor=0F172A" alt="QuizWar GitHub" /></a>
-      </p>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Sejalsoni30/GuardRail-Gate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg" /><img src="./assets/project-3-dark.svg" width="100%" alt="GuardRail-Gate" /></picture></a>
+      <p><sub>The gate every prompt must pass: real-time prompt-injection, jailbreak, and data-exfiltration firewall for…</sub></p>
+      <p><sub><code>Python</code><br /><a href="https://guard-rail-gate.vercel.app/">Live Demo ↗</a> · <a href="https://github.com/Sejalsoni30/GuardRail-Gate">Source ↗</a></sub></p>
     </td>
   </tr>
 </table>
+<p align="right"><sub>Latest push: <a href="https://github.com/Sejalsoni30/ShikshaLoop-"><strong>ShikshaLoop-</strong></a> (<code>JavaScript</code>, 2026-12-22) · Rotates weekly (2026-W52) across 31 real deployed repos</sub></p>
+<!-- ROTATING-PROJECTS:END -->
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="Gradient divider" />
+<br />
+
+<!-- ==================== VISITOR GAME: GUESS THE BUG ==================== -->
+## Guess the Bug
+
+<!-- BUG-GAME:START -->
+**Puzzle #1 of 15: The Surprise Sort**
+
+```ts
+const scores: number[] = [10, 2, 30, 4];
+scores.sort();
+console.log(scores[0]);
+```
+
+- **A.** Prints 2 as expected
+- **B.** Prints 10 because sort() compares as strings by default
+- **C.** Throws a TypeError on number[]
+
+<p>Click an option to open a pre-filled GitHub issue — a bot grades it, replies, closes the issue, and loads the next puzzle:</p>
+<p><a href="https://github.com/Sejalsoni30/Sejalsoni30/issues/new?labels=bug-game&amp;title=%5BGuess+the+Bug%5D+Puzzle+%231%3A+A&amp;body=My+answer+for+Puzzle+%231%3A+A%0A%0AJust+click+%22Create%22+%E2%80%94+a+GitHub+Action+checks+it%2C+replies%2C+closes+this+issue%2C+and+updates+the+leaderboard+automatically."><strong>[ Answer A ]</strong></a> &nbsp;&nbsp; <a href="https://github.com/Sejalsoni30/Sejalsoni30/issues/new?labels=bug-game&amp;title=%5BGuess+the+Bug%5D+Puzzle+%231%3A+B&amp;body=My+answer+for+Puzzle+%231%3A+B%0A%0AJust+click+%22Create%22+%E2%80%94+a+GitHub+Action+checks+it%2C+replies%2C+closes+this+issue%2C+and+updates+the+leaderboard+automatically."><strong>[ Answer B ]</strong></a> &nbsp;&nbsp; <a href="https://github.com/Sejalsoni30/Sejalsoni30/issues/new?labels=bug-game&amp;title=%5BGuess+the+Bug%5D+Puzzle+%231%3A+C&amp;body=My+answer+for+Puzzle+%231%3A+C%0A%0AJust+click+%22Create%22+%E2%80%94+a+GitHub+Action+checks+it%2C+replies%2C+closes+this+issue%2C+and+updates+the+leaderboard+automatically."><strong>[ Answer C ]</strong></a></p>
+
+<details>
+  <summary><strong>Top 10 Leaderboard</strong> (0 solved)</summary>
+  <br />
+
+_No solvers yet — be the first to claim #1 on the leaderboard!_
+
+</details>
+<!-- BUG-GAME:END -->
 
 <br />
 
-<!-- ==================== COLLAPSIBLE DETAILS SECTIONS ==================== -->
+<!-- ==================== COLLAPSIBLE DETAILS ==================== -->
 <details>
   <summary><strong>Full Tech Stack &amp; Competency Matrix</strong></summary>
   <br />
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Frontend &amp; UI</strong><br /><br />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>Backend &amp; Databases</strong><br /><br />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Cloud, DevOps &amp; Tools</strong><br /><br />
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>AI &amp; Integrations</strong><br /><br />
-      <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-      <img src="https://img.shields.io/badge/Web_Speech_API-00B4D8?style=flat-square&logo=googlechrome&logoColor=white" alt="Web Speech API" />
-      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-    </td>
-  </tr>
-</table>
 
 | Layer | Technologies | Typical Use |
 | :--- | :--- | :--- |
@@ -207,17 +151,18 @@
 
 </details>
 
-<br />
+<details>
+  <summary><strong>Don't click this</strong></summary>
+  <br />
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/easter-egg-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/easter-egg-light.svg" />
+      <img src="./assets/easter-egg-dark.svg" width="100%" alt="Playful Easter egg terminal card" />
+    </picture>
+  </div>
+  <p align="center"><sub>Since you scrolled all the way down: <a href="#guess-the-bug"><strong>jump to Guess the Bug ↑</strong></a> or check out <a href="https://www.sejalsoni.xyz"><strong>my interactive portfolio ↗</strong></a>.</sub></p>
+</details>
 
-<!-- ==================== FOOTER ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sejalsoni30&layout=compact&langs_count=6&card_width=460&bg_color=0F172A&border_color=334155&title_color=38BDF8&text_color=E2E8F0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sejalsoni30&layout=compact&langs_count=6&card_width=460&bg_color=FFFFFF&border_color=CBD5E1&title_color=0284C7&text_color=1E293B" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sejalsoni30&layout=compact&langs_count=6&card_width=460&bg_color=0F172A&border_color=334155&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
-  </picture>
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=Sejalsoni30&color=7C3AED&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,30:2563EB,60:06B6D4,85:7C3AED,100:EC4899&height=105&section=footer" width="100%" alt="Footer Wave" />
-</div>
+<br />
+<img src="./assets/divider.svg" width="100%" alt="Gradient divider" />

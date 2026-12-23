@@ -1,0 +1,64 @@
+name: Daily Profile Refresh
+
+on:
+  schedule:
+    # Runs daily at 18:35 UTC (00:05 IST)
+    - cron: "35 18 * * *"
+  workflow_dispatch:
+    inputs:
+      mode_override:
+        description: "Optional mode id override (e.g. debugging, shipping)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-writer
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Update Mode, Stats & Weekly Projects
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Generate Today's Mode & Typing SVGs
+        env:
+          MODE_TZ: Asia/Kolkata
+          MODE_OVERRIDE: ${{ inputs.mode_override }}
+        run: node scripts/generate-mode.mjs
+
+      - name: Generate GitHub Snapshot Stats SVGs
+        env:
+          GH_USERNAME: Sejalsoni30
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-stats.mjs
+
+      - name: Update weekly rotating projects
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-projects.mjs
+
+      - name: Re-render README sections
+        run: node scripts/render-readme.mjs
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet assets/ data/projects-state.json README.md; then
+            echo "No updates to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/projects-state.json README.md
+          git commit -m "chore: daily profile refresh (mode, stats, weekly projects)"
+          git pull --rebase origin main
+          git push origin main
