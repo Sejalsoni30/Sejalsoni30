@@ -1,13 +1,21 @@
 {
-  "syncedDate": "2026-12-24",
-  "publicRepos": 38,
+  "syncedDate": "2026-12-25",
+  "publicRepos": 39,
   "followers": 7,
   "latest": [
+    {
+      "name": "ContractLens",
+      "fullName": "ContractLens",
+      "language": "JavaScript",
+      "pushedDate": "2026-12-24",
+      "htmlUrl": "https://github.com/Sejalsoni30/ContractLens",
+      "homepage": "https://contract-lens-delta.vercel.app/"
+    },
     {
       "name": "Sejal-Portfolio",
       "fullName": "Sejal-Portfolio",
       "language": "JavaScript",
-      "pushedDate": "2026-12-23",
+      "pushedDate": "2026-12-24",
       "htmlUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
       "homepage": "https://sejalsoni.xyz/"
     },
@@ -26,14 +34,6 @@
       "pushedDate": "2026-12-22",
       "htmlUrl": "https://github.com/Sejalsoni30/ShikshaLoop-",
       "homepage": "https://client-4j1d-git-main-sejalsoni30s-projects.vercel.app/"
-    },
-    {
-      "name": "BRIEFREADY",
-      "fullName": "BRIEFREADY",
-      "language": "TypeScript",
-      "pushedDate": "2026-12-22",
-      "htmlUrl": "https://github.com/Sejalsoni30/BRIEFREADY",
-      "homepage": "https://frontend-19dh.vercel.app/"
     }
   ]
 }

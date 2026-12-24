@@ -12,7 +12,7 @@
     .tb { font-size: 11.5px; font-weight: 700; fill: #94A3B8; letter-spacing: 0.6px; }
     .ok { font-size: 11px; font-weight: 700; fill: #34D399; }
     .key { font-size: 13px; font-weight: 700; fill: #94A3B8; }
-    .sep { font-size: 13px; fill: #EC4899; opacity: 0.7; }
+    .sep { font-size: 13px; fill: #7C3AED; opacity: 0.7; }
     .val { font-size: 13.5px; font-weight: 600; }
     .line { opacity: 0; animation: reveal 0.45s ease-out forwards; }
     .scanner { animation: scanDown 4.6s linear infinite; }
@@ -39,7 +39,7 @@
     <g class="line" style="animation-delay:0.15s">
       <text x="28" y="70" class="mono key">NAME    </text>
       <text x="116" y="70" class="mono sep">::</text>
-      <text x="142" y="70" class="mono val" fill="#EC4899">Sejal Soni</text>
+      <text x="142" y="70" class="mono val" fill="#7C3AED">Sejal Soni</text>
     </g>
     <g class="line" style="animation-delay:0.43s">
       <text x="28" y="94" class="mono key">ROLE    </text>
@@ -59,17 +59,17 @@
     <g class="line" style="animation-delay:1.27s">
       <text x="28" y="166" class="mono key">STACK   </text>
       <text x="116" y="166" class="mono sep">::</text>
-      <text x="142" y="166" class="mono val" fill="#06B6D4">TypeScript  ·  MERN  ·  Google Gemini</text>
+      <text x="142" y="166" class="mono val" fill="#EC4899">TypeScript  ·  MERN  ·  Google Gemini</text>
     </g>
     <g class="line" style="animation-delay:1.55s">
       <text x="28" y="190" class="mono key">QUOTE   </text>
       <text x="116" y="190" class="mono sep">::</text>
-      <text x="142" y="190" class="mono val" fill="#F472B6">&quot;A live link speaks louder than a slide deck.&quot;</text>
+      <text x="142" y="190" class="mono val" fill="#F472B6">&quot;Defense in depth starts with simple, strict rules.&quot;</text>
     </g>
 
-    <rect x="28" y="206" width="8" height="10" rx="1.5" fill="#EC4899" class="caret" />
+    <rect x="28" y="206" width="8" height="10" rx="1.5" fill="#7C3AED" class="caret" />
     <text x="44" y="215" class="mono tb">scan complete · ready to inspect THE CORE</text>
-    <line x1="0" y1="0" x2="900" y2="0" stroke="#EC4899" stroke-width="2" class="scanner" />
+    <line x1="0" y1="0" x2="900" y2="0" stroke="#7C3AED" stroke-width="2" class="scanner" />
   </g>
   <rect x="1.5" y="1.5" width="897" height="225" rx="14" fill="none" stroke="#1E2D52" stroke-width="1.5" />
 </svg>

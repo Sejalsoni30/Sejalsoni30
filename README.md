@@ -21,7 +21,7 @@
 
 <p align="center">
 <!-- UNIVERSE-STATE:START -->
-<sub><strong>SYS.STATE:</strong> <code>SIGNAL_BOOST</code> — shipping live demos · <em>"A live link speaks louder than a slide deck."</em></sub>
+<sub><strong>SYS.STATE:</strong> <code>HARDENING</code> — security &amp; guardrails · <em>"Defense in depth starts with simple, strict rules."</em></sub>
 <!-- UNIVERSE-STATE:END -->
 </p>
 
@@ -259,7 +259,7 @@ _No challengers on the board yet — crack Puzzle #1 to claim #1._
 
 <p align="center">
 <!-- LIVE-SIGNAL:START -->
-<sub><strong>Latest signals:</strong> <a href="https://github.com/Sejalsoni30/Sejal-Portfolio"><code>Sejal-Portfolio</code></a> (<a href="https://sejalsoni.xyz/">live ↗</a>) · 2026-12-23 &nbsp;|&nbsp; <a href="https://github.com/Sejalsoni30/Blinkit"><code>Blinkit</code></a> (<a href="https://blinkit-eosin-eight.vercel.app/">live ↗</a>) · 2026-12-23 &nbsp;|&nbsp; <a href="https://github.com/Sejalsoni30/ShikshaLoop-"><code>ShikshaLoop-</code></a> (<a href="https://client-4j1d-git-main-sejalsoni30s-projects.vercel.app/">live ↗</a>) · 2026-12-22 &nbsp;|&nbsp; <a href="https://github.com/Sejalsoni30/BRIEFREADY"><code>BRIEFREADY</code></a> (<a href="https://frontend-19dh.vercel.app/">live ↗</a>) · 2026-12-22</sub>
+<sub><strong>Latest signals:</strong> <a href="https://github.com/Sejalsoni30/ContractLens"><code>ContractLens</code></a> (<a href="https://contract-lens-delta.vercel.app/">live ↗</a>) · 2026-12-24 &nbsp;|&nbsp; <a href="https://github.com/Sejalsoni30/Sejal-Portfolio"><code>Sejal-Portfolio</code></a> (<a href="https://sejalsoni.xyz/">live ↗</a>) · 2026-12-24 &nbsp;|&nbsp; <a href="https://github.com/Sejalsoni30/Blinkit"><code>Blinkit</code></a> (<a href="https://blinkit-eosin-eight.vercel.app/">live ↗</a>) · 2026-12-23 &nbsp;|&nbsp; <a href="https://github.com/Sejalsoni30/ShikshaLoop-"><code>ShikshaLoop-</code></a> (<a href="https://client-4j1d-git-main-sejalsoni30s-projects.vercel.app/">live ↗</a>) · 2026-12-22</sub>
 <!-- LIVE-SIGNAL:END -->
 </p>
 

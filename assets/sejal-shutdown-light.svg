@@ -32,16 +32,16 @@
 
     <!-- Standby power emblem -->
     <g class="pwr">
-      <circle cx="70" cy="80" r="30" fill="#EC4899" fill-opacity="0.12" stroke="url(#sdEdge)" stroke-width="2" />
-      <path d="M 59 69 A 15 15 0 1 0 81 69" fill="none" stroke="#EC4899" stroke-width="2.6" stroke-linecap="round" />
-      <line x1="70" y1="59" x2="70" y2="76" stroke="#EC4899" stroke-width="2.6" stroke-linecap="round" />
+      <circle cx="70" cy="80" r="30" fill="#7C3AED" fill-opacity="0.12" stroke="url(#sdEdge)" stroke-width="2" />
+      <path d="M 59 69 A 15 15 0 1 0 81 69" fill="none" stroke="#7C3AED" stroke-width="2.6" stroke-linecap="round" />
+      <line x1="70" y1="59" x2="70" y2="76" stroke="#7C3AED" stroke-width="2.6" stroke-linecap="round" />
     </g>
 
     <text x="122" y="48" class="mono hdr">LEVEL 09 // SEJAL.EXE :: STANDBY</text>
     <text x="122" y="84" class="sans big">SESSION COMPLETE</text>
     <text x="122" y="112" class="sans sub">Have a real product or AI workflow in mind? Let&#39;s build it together.</text>
-    <text x="870" y="48" text-anchor="end" class="mono hdr">STATE: SIGNAL BOOST</text>
-    <rect x="856" y="98" width="9" height="14" rx="1.5" fill="#EC4899" class="caret" />
+    <text x="870" y="48" text-anchor="end" class="mono hdr">STATE: HARDENING</text>
+    <rect x="856" y="98" width="9" height="14" rx="1.5" fill="#7C3AED" class="caret" />
   </g>
   <rect x="1.5" y="1.5" width="897" height="149" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
 </svg>

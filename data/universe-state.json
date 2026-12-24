@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timeZone": "Asia/Kolkata",
-  "previousId": "NIGHT_SHIP",
-  "id": "SIGNAL_BOOST",
-  "label": "SIGNAL BOOST",
-  "mood": "shipping live demos",
-  "accent": "#EC4899",
-  "secondary": "#06B6D4",
-  "heroMessage": "Putting real tools behind real URLs anyone can test right now.",
-  "quote": "A live link speaks louder than a slide deck.",
+  "previousId": "SIGNAL_BOOST",
+  "id": "HARDENING",
+  "label": "HARDENING",
+  "mood": "security & guardrails",
+  "accent": "#7C3AED",
+  "secondary": "#EC4899",
+  "heroMessage": "Validating untrusted inputs at the boundary and failing closed.",
+  "quote": "Defense in depth starts with simple, strict rules.",
   "rare": false
 }
