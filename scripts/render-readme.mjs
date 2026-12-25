@@ -48,17 +48,25 @@ function renderProjectsGridBlock(missions) {
   return [`<table width="100%">`, ...rows, `</table>`].join("\n");
 }
 
+function formatContributors(list) {
+  const safe = (list || [])
+    .filter((c) => SAFE_USER_RE.test(c.login))
+    .map((c) => `[@${c.login}](https://github.com/${c.login}) (${Number(c.contributions)})`);
+  return safe.length ? safe.join(", ") : "—";
+}
+
 function renderRepoMetricsBlock(metrics) {
   const repos = metrics.repos || [];
-  const pillsHtml = `<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pr-pills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pr-pills-light.svg" /><img src="./assets/pr-pills-light.svg" width="460" alt="Pull Requests: ${Number(metrics.totals?.totalPrs) || 0}, Merged PRs: ${Number(metrics.totals?.mergedPrs) || 0}, Public Commits: ${Number(metrics.totals?.publicCommits) || 0}" /></picture></p>`;
+  const totalRepos = Number(metrics.totals?.publicRepos) || (metrics.allRepos || []).length || 0;
+  const totalPrs = Number(metrics.totals?.totalPrs) || 0;
+  const mergedPrs = Number(metrics.totals?.mergedPrs) || 0;
+  const publicCommits = Number(metrics.totals?.publicCommits) || 0;
+
+  const pillsHtml = `<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pr-pills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pr-pills-light.svg" /><img src="./assets/pr-pills-light.svg" width="614" alt="Public Repos: ${totalRepos}, Pull Requests: ${totalPrs}, Merged PRs: ${mergedPrs}, Public Commits: ${publicCommits}" /></picture></p>`;
 
   const tableRows = repos.map((r) => {
     const repoUrl = escapeHtml(safeHttpUrl(r.repoUrl));
-    const contributors = (r.contributors || [])
-      .filter((c) => SAFE_USER_RE.test(c.login))
-      .map((c) => `[@${c.login}](https://github.com/${c.login}) (${Number(c.contributions)})`)
-      .join(", ");
-    return `| [${escapeHtml(r.name)}](${repoUrl}) | ${Number(r.prs)} | ${Number(r.commits)} | ${contributors || "—"} |`;
+    return `| [${escapeHtml(r.name)}](${repoUrl}) | ${Number(r.prs)} | ${Number(r.commits)} | ${formatContributors(r.contributors)} |`;
   });
 
   return [
@@ -70,6 +78,35 @@ function renderRepoMetricsBlock(metrics) {
   ].join("\n");
 }
 
+function renderAllReposBlock(metrics) {
+  const allRepos = metrics.allRepos || [];
+  const count = Number(metrics.totals?.publicRepos) || allRepos.length;
+
+  const rows = allRepos.map((r, idx) => {
+    const repoUrl = escapeHtml(safeHttpUrl(r.repoUrl));
+    const demoUrl = safeHttpUrl(r.homepageUrl);
+    const forkTag = r.isFork ? " *(fork)*" : "";
+    const liveTag = demoUrl ? ` · [Live ↗](${escapeHtml(demoUrl)})` : "";
+    const lang = r.language ? escapeHtml(r.language) : "—";
+    const prsCell = r.prs !== null && r.prs !== undefined ? String(Number(r.prs)) : "—";
+    const commitsCell = r.commits !== null && r.commits !== undefined ? String(Number(r.commits)) : "—";
+    const updated = r.pushedDate ? escapeHtml(r.pushedDate) : "—";
+
+    return `| ${idx + 1} | [${escapeHtml(r.name)}](${repoUrl})${forkTag}${liveTag} | ${lang} | ${Number(r.stars || 0)} | ${prsCell} | ${commitsCell} | ${formatContributors(r.contributors)} | ${updated} |`;
+  });
+
+  return [
+    `<details>`,
+    `  <summary><strong>All Public Repositories (${count}) · Auto-Synced</strong></summary>`,
+    `  <br />`,
+    ``,
+    `| # | Repository | Language | Stars | PRs | Commits | Coordinators / Contributors | Updated |`,
+    `| :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: |`,
+    ...rows,
+    `</details>`,
+  ].join("\n");
+}
+
 function main() {
   const readmePath = path.join(ROOT, "README.md");
   const missions = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "missions.json"), "utf8"));
@@ -78,9 +115,12 @@ function main() {
   let readme = fs.readFileSync(readmePath, "utf8").replace(/^\uFEFF/, "");
   readme = replaceMarkerBlock(readme, "FEATURED-GRID", renderProjectsGridBlock(missions));
   readme = replaceMarkerBlock(readme, "REPO-METRICS", renderRepoMetricsBlock(repoMetrics));
+  readme = replaceMarkerBlock(readme, "ALL-REPOS", renderAllReposBlock(repoMetrics));
 
   fs.writeFileSync(readmePath, readme, "utf8");
-  console.log(`Rendered clean Bento README (commits=${repoMetrics.totals?.publicCommits}, PRs=${repoMetrics.totals?.totalPrs}).`);
+  console.log(
+    `Rendered clean Bento README (repos=${repoMetrics.totals?.publicRepos}, listed=${repoMetrics.allRepos?.length || 0}, commits=${repoMetrics.totals?.publicCommits}, PRs=${repoMetrics.totals?.totalPrs}).`
+  );
 }
 
 main();
