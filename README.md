@@ -82,46 +82,46 @@
 
 | # | Repository | Language | Stars | PRs | Commits | Coordinators / Contributors | Updated |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: |
-| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | — | — | — | 2026-12-25 |
-| 2 | [Aangan](https://github.com/Sejalsoni30/Aangan) | TypeScript | 0 | — | — | — | 2026-12-25 |
-| 3 | [ContractLens](https://github.com/Sejalsoni30/ContractLens) · [Live ↗](https://contract-lens-delta.vercel.app/) | JavaScript | 0 | — | — | — | 2026-12-25 |
-| 4 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 9 | — | — | — | 2026-12-24 |
-| 5 | [Blinkit](https://github.com/Sejalsoni30/Blinkit) · [Live ↗](https://blinkit-eosin-eight.vercel.app/) | TypeScript | 0 | — | — | — | 2026-12-23 |
-| 6 | [ShikshaLoop-](https://github.com/Sejalsoni30/ShikshaLoop-) · [Live ↗](https://client-4j1d-git-main-sejalsoni30s-projects.vercel.app/) | JavaScript | 0 | — | — | — | 2026-12-22 |
-| 7 | [BRIEFREADY](https://github.com/Sejalsoni30/BRIEFREADY) · [Live ↗](https://frontend-19dh.vercel.app/) | TypeScript | 0 | — | — | — | 2026-12-22 |
-| 8 | [VeriScope](https://github.com/Sejalsoni30/VeriScope) | Python | 0 | — | — | — | 2026-12-21 |
-| 9 | [GaliPark-](https://github.com/Sejalsoni30/GaliPark-) · [Live ↗](https://gali-park.vercel.app/) | JavaScript | 0 | — | — | — | 2026-12-18 |
+| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 26 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-25 |
+| 2 | [Aangan](https://github.com/Sejalsoni30/Aangan) | TypeScript | 0 | 0 | 4 | [@Sejalsoni30](https://github.com/Sejalsoni30) (4) | 2026-12-25 |
+| 3 | [ContractLens](https://github.com/Sejalsoni30/ContractLens) · [Live ↗](https://contract-lens-delta.vercel.app/) | JavaScript | 0 | 0 | 14 | [@Sejalsoni30](https://github.com/Sejalsoni30) (14) | 2026-12-25 |
+| 4 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 9 | 0 | 79 | [@Sejalsoni30](https://github.com/Sejalsoni30) (79) | 2026-12-24 |
+| 5 | [Blinkit](https://github.com/Sejalsoni30/Blinkit) · [Live ↗](https://blinkit-eosin-eight.vercel.app/) | TypeScript | 0 | 3 | 26 | [@Sejalsoni30](https://github.com/Sejalsoni30) (26) | 2026-12-23 |
+| 6 | [ShikshaLoop-](https://github.com/Sejalsoni30/ShikshaLoop-) · [Live ↗](https://client-4j1d-git-main-sejalsoni30s-projects.vercel.app/) | JavaScript | 0 | 2 | 12 | [@Sejalsoni30](https://github.com/Sejalsoni30) (12) | 2026-12-22 |
+| 7 | [BRIEFREADY](https://github.com/Sejalsoni30/BRIEFREADY) · [Live ↗](https://frontend-19dh.vercel.app/) | TypeScript | 0 | 0 | 42 | [@Sejalsoni30](https://github.com/Sejalsoni30) (42) | 2026-12-22 |
+| 8 | [VeriScope](https://github.com/Sejalsoni30/VeriScope) | Python | 0 | 0 | 3 | [@Sejalsoni30](https://github.com/Sejalsoni30) (3) | 2026-12-21 |
+| 9 | [GaliPark-](https://github.com/Sejalsoni30/GaliPark-) · [Live ↗](https://gali-park.vercel.app/) | JavaScript | 0 | 0 | 14 | [@Sejalsoni30](https://github.com/Sejalsoni30) (14) | 2026-12-18 |
 | 10 | [GuardRail-Gate](https://github.com/Sejalsoni30/GuardRail-Gate) · [Live ↗](https://guard-rail-gate.vercel.app/) | Python | 0 | 1 | 20 | [@Sejalsoni30](https://github.com/Sejalsoni30) (20) | 2026-12-16 |
-| 11 | [DigiKhata](https://github.com/Sejalsoni30/DigiKhata) · [Live ↗](https://digikhata-tan.vercel.app/) | Python | 0 | — | — | — | 2026-12-15 |
-| 12 | [Practo_Tracker](https://github.com/Sejalsoni30/Practo_Tracker) · [Live ↗](https://practo-tracker.vercel.app/) | JavaScript | 0 | — | — | — | 2026-12-14 |
+| 11 | [DigiKhata](https://github.com/Sejalsoni30/DigiKhata) · [Live ↗](https://digikhata-tan.vercel.app/) | Python | 0 | 3 | 15 | [@Sejalsoni30](https://github.com/Sejalsoni30) (15) | 2026-12-15 |
+| 12 | [Practo_Tracker](https://github.com/Sejalsoni30/Practo_Tracker) · [Live ↗](https://practo-tracker.vercel.app/) | JavaScript | 0 | 0 | 15 | [@Sejalsoni30](https://github.com/Sejalsoni30) (15) | 2026-12-14 |
 | 13 | [ShopSmart-Ai](https://github.com/Sejalsoni30/ShopSmart-Ai) · [Live ↗](https://shop-smart-ai-murex.vercel.app/) | JavaScript | 0 | 2 | 10 | [@Sejalsoni30](https://github.com/Sejalsoni30) (7), [@ShreyanshGupta205](https://github.com/ShreyanshGupta205) (3) | 2026-12-14 |
-| 14 | [TestTruth](https://github.com/Sejalsoni30/TestTruth) · [Live ↗](https://test-truth.vercel.app/) | TypeScript | 0 | — | — | — | 2026-12-11 |
-| 15 | [RailPulse_AI](https://github.com/Sejalsoni30/RailPulse_AI) · [Live ↗](https://railpulse-ai-silk.vercel.app/) | TypeScript | 0 | — | — | — | 2026-12-10 |
-| 16 | [AI_SCAM_SHIELD](https://github.com/Sejalsoni30/AI_SCAM_SHIELD) · [Live ↗](https://ai-scam-shield-jade.vercel.app/) | TypeScript | 0 | — | — | — | 2026-12-06 |
-| 17 | [United_Coffee](https://github.com/Sejalsoni30/United_Coffee) · [Live ↗](https://sejalsoni30.github.io/United_Coffee/) | JavaScript | 0 | — | — | — | 2026-12-05 |
-| 18 | [final_alumni](https://github.com/Sejalsoni30/final_alumni) *(fork)* · [Live ↗](https://final-alumni-vi7i-git-main-mohit-9098s-projects.vercel.app/) | JavaScript | 0 | — | — | — | 2026-12-02 |
-| 19 | [EventPlanner](https://github.com/Sejalsoni30/EventPlanner) · [Live ↗](https://sejalsoni30.github.io/EventPlanner/) | TypeScript | 0 | — | — | — | 2026-11-29 |
-| 20 | [TriadArena](https://github.com/Sejalsoni30/TriadArena) · [Live ↗](https://triad-arena-nu.vercel.app/) | TypeScript | 0 | — | — | — | 2026-11-26 |
-| 21 | [BlueHorizon](https://github.com/Sejalsoni30/BlueHorizon) · [Live ↗](https://blue-horizon-swart.vercel.app/) | TypeScript | 0 | — | — | — | 2026-11-24 |
-| 22 | [SourceFlow](https://github.com/Sejalsoni30/SourceFlow) · [Live ↗](https://source-flow-53fm.vercel.app/) | JavaScript | 0 | — | — | — | 2026-11-22 |
-| 23 | [RoleForge](https://github.com/Sejalsoni30/RoleForge) · [Live ↗](https://roleforge-rust.vercel.app/) | TypeScript | 0 | — | — | — | 2026-11-22 |
-| 24 | [ChartTrap](https://github.com/Sejalsoni30/ChartTrap) | Python | 0 | — | — | — | 2026-11-20 |
-| 25 | [Breezy_City](https://github.com/Sejalsoni30/Breezy_City) · [Live ↗](https://breezy-city-51hh.onrender.com/) | TypeScript | 0 | — | — | — | 2026-11-19 |
-| 26 | [AgroSenseAI](https://github.com/Sejalsoni30/AgroSenseAI) · [Live ↗](https://agro-sense-ai-beta.vercel.app/) | TypeScript | 0 | — | — | — | 2026-10-31 |
-| 27 | [NetSentry-6G](https://github.com/Sejalsoni30/NetSentry-6G) · [Live ↗](https://net-sentry-6-g.vercel.app/) | TypeScript | 0 | — | — | — | 2026-10-30 |
-| 28 | [Task_Manager](https://github.com/Sejalsoni30/Task_Manager) | JavaScript | 0 | — | — | — | 2026-10-29 |
-| 29 | [Zendesk](https://github.com/Sejalsoni30/Zendesk) · [Live ↗](https://frontend-kohl-iota-58.vercel.app/) | TypeScript | 0 | — | — | — | 2026-10-28 |
-| 30 | [AURELIA](https://github.com/Sejalsoni30/AURELIA) · [Live ↗](https://sejalsoni30.github.io/AURELIA/) | JavaScript | 0 | — | — | — | 2026-10-27 |
-| 31 | [Aetheris](https://github.com/Sejalsoni30/Aetheris) · [Live ↗](https://sejalsoni30.github.io/Aetheris/) | JavaScript | 0 | — | — | — | 2026-10-24 |
+| 14 | [TestTruth](https://github.com/Sejalsoni30/TestTruth) · [Live ↗](https://test-truth.vercel.app/) | TypeScript | 0 | 3 | 23 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-11 |
+| 15 | [RailPulse_AI](https://github.com/Sejalsoni30/RailPulse_AI) · [Live ↗](https://railpulse-ai-silk.vercel.app/) | TypeScript | 0 | 4 | 12 | [@Sejalsoni30](https://github.com/Sejalsoni30) (12) | 2026-12-10 |
+| 16 | [AI_SCAM_SHIELD](https://github.com/Sejalsoni30/AI_SCAM_SHIELD) · [Live ↗](https://ai-scam-shield-jade.vercel.app/) | TypeScript | 0 | 0 | 3 | [@Sejalsoni30](https://github.com/Sejalsoni30) (3) | 2026-12-06 |
+| 17 | [United_Coffee](https://github.com/Sejalsoni30/United_Coffee) · [Live ↗](https://sejalsoni30.github.io/United_Coffee/) | JavaScript | 0 | 0 | 13 | [@Sejalsoni30](https://github.com/Sejalsoni30) (13) | 2026-12-05 |
+| 18 | [final_alumni](https://github.com/Sejalsoni30/final_alumni) *(fork)* · [Live ↗](https://final-alumni-vi7i-git-main-mohit-9098s-projects.vercel.app/) | JavaScript | 0 | 1 | 28 | [@Sejalsoni30](https://github.com/Sejalsoni30) (20), [@mohit-9098](https://github.com/mohit-9098) (8) | 2026-12-02 |
+| 19 | [EventPlanner](https://github.com/Sejalsoni30/EventPlanner) · [Live ↗](https://sejalsoni30.github.io/EventPlanner/) | TypeScript | 0 | 0 | 24 | [@Sejalsoni30](https://github.com/Sejalsoni30) (24) | 2026-11-29 |
+| 20 | [TriadArena](https://github.com/Sejalsoni30/TriadArena) · [Live ↗](https://triad-arena-nu.vercel.app/) | TypeScript | 0 | 0 | 4 | [@Sejalsoni30](https://github.com/Sejalsoni30) (4) | 2026-11-26 |
+| 21 | [BlueHorizon](https://github.com/Sejalsoni30/BlueHorizon) · [Live ↗](https://blue-horizon-swart.vercel.app/) | TypeScript | 0 | 1 | 10 | [@Sejalsoni30](https://github.com/Sejalsoni30) (10) | 2026-11-24 |
+| 22 | [SourceFlow](https://github.com/Sejalsoni30/SourceFlow) · [Live ↗](https://source-flow-53fm.vercel.app/) | JavaScript | 0 | 1 | 9 | [@Sejalsoni30](https://github.com/Sejalsoni30) (9) | 2026-11-22 |
+| 23 | [RoleForge](https://github.com/Sejalsoni30/RoleForge) · [Live ↗](https://roleforge-rust.vercel.app/) | TypeScript | 0 | 2 | 21 | [@Sejalsoni30](https://github.com/Sejalsoni30) (21) | 2026-11-22 |
+| 24 | [ChartTrap](https://github.com/Sejalsoni30/ChartTrap) | Python | 0 | 0 | 1 | [@Sejalsoni30](https://github.com/Sejalsoni30) (1) | 2026-11-20 |
+| 25 | [Breezy_City](https://github.com/Sejalsoni30/Breezy_City) · [Live ↗](https://breezy-city-51hh.onrender.com/) | TypeScript | 0 | 0 | 14 | [@Sejalsoni30](https://github.com/Sejalsoni30) (14) | 2026-11-19 |
+| 26 | [AgroSenseAI](https://github.com/Sejalsoni30/AgroSenseAI) · [Live ↗](https://agro-sense-ai-beta.vercel.app/) | TypeScript | 0 | 0 | 17 | [@Sejalsoni30](https://github.com/Sejalsoni30) (17) | 2026-10-31 |
+| 27 | [NetSentry-6G](https://github.com/Sejalsoni30/NetSentry-6G) · [Live ↗](https://net-sentry-6-g.vercel.app/) | TypeScript | 0 | 0 | 7 | [@Sejalsoni30](https://github.com/Sejalsoni30) (7) | 2026-10-30 |
+| 28 | [Task_Manager](https://github.com/Sejalsoni30/Task_Manager) | JavaScript | 0 | 0 | 6 | [@Sejalsoni30](https://github.com/Sejalsoni30) (6) | 2026-10-29 |
+| 29 | [Zendesk](https://github.com/Sejalsoni30/Zendesk) · [Live ↗](https://frontend-kohl-iota-58.vercel.app/) | TypeScript | 0 | 0 | 11 | [@Sejalsoni30](https://github.com/Sejalsoni30) (11) | 2026-10-28 |
+| 30 | [AURELIA](https://github.com/Sejalsoni30/AURELIA) · [Live ↗](https://sejalsoni30.github.io/AURELIA/) | JavaScript | 0 | 0 | 5 | [@Sejalsoni30](https://github.com/Sejalsoni30) (5) | 2026-10-27 |
+| 31 | [Aetheris](https://github.com/Sejalsoni30/Aetheris) · [Live ↗](https://sejalsoni30.github.io/Aetheris/) | JavaScript | 0 | 0 | 15 | [@Sejalsoni30](https://github.com/Sejalsoni30) (15) | 2026-10-24 |
 | 32 | [CodeOrbit](https://github.com/Sejalsoni30/CodeOrbit) · [Live ↗](https://client-ten-smoky-86.vercel.app/) | JavaScript | 0 | 0 | 17 | [@Sejalsoni30](https://github.com/Sejalsoni30) (17) | 2026-10-16 |
-| 33 | [Wizard_Chess](https://github.com/Sejalsoni30/Wizard_Chess) | TypeScript | 0 | — | — | — | 2026-10-15 |
-| 34 | [SoulfulWords](https://github.com/Sejalsoni30/SoulfulWords) · [Live ↗](https://soulmatewords.vercel.app/) | JavaScript | 0 | — | — | — | 2026-10-12 |
-| 35 | [SAHAYAK-AI](https://github.com/Sejalsoni30/SAHAYAK-AI) · [Live ↗](https://sahayak-ai-sable.vercel.app/) | JavaScript | 0 | — | — | — | 2026-09-23 |
-| 36 | [Virtual-educator](https://github.com/Sejalsoni30/Virtual-educator) · [Live ↗](https://ai-teacher-five-zeta.vercel.app/) | JavaScript | 0 | — | — | — | 2026-09-05 |
-| 37 | [SkyGuard_AI](https://github.com/Sejalsoni30/SkyGuard_AI) *(fork)* · [Live ↗](https://frontend-wheat-six-38.vercel.app/) | TypeScript | 0 | — | — | — | 2026-08-12 |
+| 33 | [Wizard_Chess](https://github.com/Sejalsoni30/Wizard_Chess) | TypeScript | 0 | 0 | 3 | [@Sejalsoni30](https://github.com/Sejalsoni30) (3) | 2026-10-15 |
+| 34 | [SoulfulWords](https://github.com/Sejalsoni30/SoulfulWords) · [Live ↗](https://soulmatewords.vercel.app/) | JavaScript | 0 | 0 | 8 | [@Sejalsoni30](https://github.com/Sejalsoni30) (8) | 2026-10-12 |
+| 35 | [SAHAYAK-AI](https://github.com/Sejalsoni30/SAHAYAK-AI) · [Live ↗](https://sahayak-ai-sable.vercel.app/) | JavaScript | 0 | 0 | 4 | [@Sejalsoni30](https://github.com/Sejalsoni30) (4) | 2026-09-23 |
+| 36 | [Virtual-educator](https://github.com/Sejalsoni30/Virtual-educator) · [Live ↗](https://ai-teacher-five-zeta.vercel.app/) | JavaScript | 0 | 0 | 6 | [@Sejalsoni30](https://github.com/Sejalsoni30) (6) | 2026-09-05 |
+| 37 | [SkyGuard_AI](https://github.com/Sejalsoni30/SkyGuard_AI) *(fork)* · [Live ↗](https://frontend-wheat-six-38.vercel.app/) | TypeScript | 0 | 1 | 36 | [@ShreyanshGupta205](https://github.com/ShreyanshGupta205) (35), [@Sejalsoni30](https://github.com/Sejalsoni30) (1) | 2026-08-12 |
 | 38 | [VisionAI-Video-Editor](https://github.com/Sejalsoni30/VisionAI-Video-Editor) · [Live ↗](https://vision-ai-video-editor.vercel.app/) | JavaScript | 0 | 0 | 50 | [@Sejalsoni30](https://github.com/Sejalsoni30) (50) | 2026-04-29 |
-| 39 | [Elite_Auto_Wash](https://github.com/Sejalsoni30/Elite_Auto_Wash) · [Live ↗](https://elite-auto-wash.vercel.app/) | HTML | 0 | — | — | — | 2026-04-18 |
-| 40 | [QuizWar](https://github.com/Sejalsoni30/QuizWar) · [Live ↗](https://quiz-war-livid.vercel.app/) | TypeScript | 0 | — | — | — | 2026-03-01 |
+| 39 | [Elite_Auto_Wash](https://github.com/Sejalsoni30/Elite_Auto_Wash) · [Live ↗](https://elite-auto-wash.vercel.app/) | HTML | 0 | 0 | 1 | [@Sejalsoni30](https://github.com/Sejalsoni30) (1) | 2026-04-18 |
+| 40 | [QuizWar](https://github.com/Sejalsoni30/QuizWar) · [Live ↗](https://quiz-war-livid.vercel.app/) | TypeScript | 0 | 0 | 2 | [@ShreyanshGupta205](https://github.com/ShreyanshGupta205) (2) | 2026-03-01 |
 </details>
 <!-- ALL-REPOS:END -->
 

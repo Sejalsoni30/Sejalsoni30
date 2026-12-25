@@ -74,10 +74,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-25",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 26,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 23
+        }
+      ]
     },
     {
       "name": "Aangan",
@@ -88,10 +93,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-25",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 4,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 4
+        }
+      ]
     },
     {
       "name": "ContractLens",
@@ -102,10 +112,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-25",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 14,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 14
+        }
+      ]
     },
     {
       "name": "Sejal-Portfolio",
@@ -116,10 +131,15 @@
       "stars": 9,
       "isFork": false,
       "pushedDate": "2026-12-24",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 79,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 79
+        }
+      ]
     },
     {
       "name": "Blinkit",
@@ -130,10 +150,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-23",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 3,
+      "mergedPrs": 3,
+      "commits": 26,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 26
+        }
+      ]
     },
     {
       "name": "ShikshaLoop-",
@@ -144,10 +169,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-22",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 2,
+      "mergedPrs": 2,
+      "commits": 12,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 12
+        }
+      ]
     },
     {
       "name": "BRIEFREADY",
@@ -158,10 +188,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-22",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 42,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 42
+        }
+      ]
     },
     {
       "name": "VeriScope",
@@ -172,10 +207,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-21",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 3,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 3
+        }
+      ]
     },
     {
       "name": "GaliPark-",
@@ -186,10 +226,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-18",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 14,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 14
+        }
+      ]
     },
     {
       "name": "GuardRail-Gate",
@@ -219,10 +264,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-15",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 3,
+      "mergedPrs": 3,
+      "commits": 15,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 15
+        }
+      ]
     },
     {
       "name": "Practo_Tracker",
@@ -233,10 +283,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-14",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 15,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 15
+        }
+      ]
     },
     {
       "name": "ShopSmart-Ai",
@@ -270,10 +325,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-11",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 3,
+      "mergedPrs": 3,
+      "commits": 23,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 23
+        }
+      ]
     },
     {
       "name": "RailPulse_AI",
@@ -284,10 +344,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-10",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 4,
+      "mergedPrs": 4,
+      "commits": 12,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 12
+        }
+      ]
     },
     {
       "name": "AI_SCAM_SHIELD",
@@ -298,10 +363,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-06",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 3,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 3
+        }
+      ]
     },
     {
       "name": "United_Coffee",
@@ -312,10 +382,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-12-05",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 13,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 13
+        }
+      ]
     },
     {
       "name": "final_alumni",
@@ -326,10 +401,19 @@
       "stars": 0,
       "isFork": true,
       "pushedDate": "2026-12-02",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 1,
+      "mergedPrs": 1,
+      "commits": 28,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 20
+        },
+        {
+          "login": "mohit-9098",
+          "contributions": 8
+        }
+      ]
     },
     {
       "name": "EventPlanner",
@@ -340,10 +424,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-11-29",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 24,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 24
+        }
+      ]
     },
     {
       "name": "TriadArena",
@@ -354,10 +443,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-11-26",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 4,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 4
+        }
+      ]
     },
     {
       "name": "BlueHorizon",
@@ -368,10 +462,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-11-24",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 1,
+      "mergedPrs": 1,
+      "commits": 10,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 10
+        }
+      ]
     },
     {
       "name": "SourceFlow",
@@ -382,10 +481,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-11-22",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 1,
+      "mergedPrs": 1,
+      "commits": 9,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 9
+        }
+      ]
     },
     {
       "name": "RoleForge",
@@ -396,10 +500,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-11-22",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 2,
+      "mergedPrs": 2,
+      "commits": 21,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 21
+        }
+      ]
     },
     {
       "name": "ChartTrap",
@@ -410,10 +519,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-11-20",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 1,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 1
+        }
+      ]
     },
     {
       "name": "Breezy_City",
@@ -424,10 +538,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-11-19",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 14,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 14
+        }
+      ]
     },
     {
       "name": "AgroSenseAI",
@@ -438,10 +557,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-31",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 17,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 17
+        }
+      ]
     },
     {
       "name": "NetSentry-6G",
@@ -452,10 +576,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-30",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 7,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 7
+        }
+      ]
     },
     {
       "name": "Task_Manager",
@@ -466,10 +595,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-29",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 6,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 6
+        }
+      ]
     },
     {
       "name": "Zendesk",
@@ -480,10 +614,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-28",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 11,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 11
+        }
+      ]
     },
     {
       "name": "AURELIA",
@@ -494,10 +633,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-27",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 5,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 5
+        }
+      ]
     },
     {
       "name": "Aetheris",
@@ -508,10 +652,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-24",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 15,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 15
+        }
+      ]
     },
     {
       "name": "CodeOrbit",
@@ -541,10 +690,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-15",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 3,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 3
+        }
+      ]
     },
     {
       "name": "SoulfulWords",
@@ -555,10 +709,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-10-12",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 8,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 8
+        }
+      ]
     },
     {
       "name": "SAHAYAK-AI",
@@ -569,10 +728,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-09-23",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 4,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 4
+        }
+      ]
     },
     {
       "name": "Virtual-educator",
@@ -583,10 +747,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-09-05",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 6,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 6
+        }
+      ]
     },
     {
       "name": "SkyGuard_AI",
@@ -597,10 +766,19 @@
       "stars": 0,
       "isFork": true,
       "pushedDate": "2026-08-12",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 1,
+      "mergedPrs": 0,
+      "commits": 36,
+      "contributors": [
+        {
+          "login": "ShreyanshGupta205",
+          "contributions": 35
+        },
+        {
+          "login": "Sejalsoni30",
+          "contributions": 1
+        }
+      ]
     },
     {
       "name": "VisionAI-Video-Editor",
@@ -630,10 +808,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-04-18",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 1,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 1
+        }
+      ]
     },
     {
       "name": "QuizWar",
@@ -644,10 +827,15 @@
       "stars": 0,
       "isFork": false,
       "pushedDate": "2026-03-01",
-      "prs": null,
-      "mergedPrs": null,
-      "commits": null,
-      "contributors": []
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 2,
+      "contributors": [
+        {
+          "login": "ShreyanshGupta205",
+          "contributions": 2
+        }
+      ]
     }
   ]
 }

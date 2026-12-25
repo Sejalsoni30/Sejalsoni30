@@ -27,8 +27,8 @@
     <text x="416" y="106" text-anchor="end" class="mono val">572</text>
     <text x="22" y="128" class="sans key">Pull Requests</text>
     <text x="416" y="128" text-anchor="end" class="mono val">24</text>
-    <text x="22" y="150" class="sans key">Merged PRs</text>
-    <text x="416" y="150" text-anchor="end" class="mono val">23</text>
+    <text x="22" y="150" class="sans key">1Y Contributions</text>
+    <text x="416" y="150" text-anchor="end" class="mono val">644 (16d streak)</text>
   </g>
   <rect x="1" y="1" width="436" height="172" rx="12" fill="none" stroke="#0F172A" stroke-opacity="0.65" stroke-width="1.2" />
 </svg>
