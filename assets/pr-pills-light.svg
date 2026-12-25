@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="28" viewBox="0 0 460 28" role="img" aria-label="Pull Requests: 24, Merged PRs: 23, Public Commits: 571">
+  <style>
+    .pill { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+  <g>
+    <rect x="0" y="1" width="148" height="26" rx="6" fill="#0F766E" />
+    <text x="74" y="18" text-anchor="middle" class="pill">Pull Requests: 24</text>
+  </g>
+  <g>
+    <rect x="158" y="1" width="132" height="26" rx="6" fill="#0E7490" />
+    <text x="224" y="18" text-anchor="middle" class="pill">Merged PRs: 23</text>
+  </g>
+  <g>
+    <rect x="300" y="1" width="158" height="26" rx="6" fill="#0D9488" />
+    <text x="379" y="18" text-anchor="middle" class="pill">Public Commits: 571</text>
+  </g>
+</svg>

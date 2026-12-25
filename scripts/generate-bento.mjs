@@ -208,34 +208,6 @@ function buildActionButtonSvg(label, variant, theme) {
 `;
 }
 
-function buildHighlightCardSvg(item, theme) {
-  const isDark = theme === "dark";
-  const bg = isDark ? "#161B22" : "#FFFFFF";
-  const border = isDark ? "#30363D" : "#D0D7DE";
-  const titleCol = isDark ? "#F0F6FC" : "#111827";
-  const subCol = isDark ? "#94A3B8" : "#4B5563";
-  const kCol = isDark ? "#2DD4BF" : "#0F766E";
-  const W = 286;
-  const H = 104;
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(item.title)}: ${escapeXml(item.lines.join(" "))}">
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .tag { font-size: 10px; font-weight: 700; fill: ${kCol}; letter-spacing: 0.6px; }
-    .t { font-size: 15px; font-weight: 800; fill: ${titleCol}; }
-    .s { font-size: 12.2px; fill: ${subCol}; }
-  </style>
-  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="12" fill="${bg}" stroke="${border}" stroke-width="1.2" />
-  <rect x="1" y="16" width="3" height="24" rx="1.5" fill="${kCol}" />
-  <text x="18" y="29" class="mono tag">${escapeXml(item.kicker)}</text>
-  <text x="18" y="51" class="sans t">${escapeXml(item.title)}</text>
-  <text x="18" y="73" class="sans s">${escapeXml(item.lines[0] || "")}</text>
-  <text x="18" y="90" class="sans s">${escapeXml(item.lines[1] || "")}</text>
-</svg>
-`;
-}
-
 async function fetchLatestPush(username) {
   const headers = {
     "User-Agent": "Sejalsoni30-bento-updater",
@@ -299,30 +271,6 @@ async function main() {
   missions.forEach((proj, idx) => {
     for (const theme of ["dark", "light"]) {
       fs.writeFileSync(path.join(assetsDir, `card-${idx + 1}-${theme}.svg`), buildProjectCardSvg(proj, idx, theme), "utf8");
-    }
-  });
-
-  // 3. 3 Real Credentials & Focus Bento cards
-  const highlights = [
-    {
-      kicker: "EDUCATION",
-      title: "B.Tech in Computer Science",
-      lines: ["Completed at Sardar Patel", "University, Balaghat."],
-    },
-    {
-      kicker: "TRAINING",
-      title: "Full-Stack & MERN",
-      lines: ["RTSoft Solutions & Connect", "Shiksha certified training."],
-    },
-    {
-      kicker: "DAILY FOCUS",
-      title: "TypeScript & GenAI Apps",
-      lines: ["Shipping practical Gemini", "workflows & live web tools."],
-    },
-  ];
-  highlights.forEach((h, idx) => {
-    for (const theme of ["dark", "light"]) {
-      fs.writeFileSync(path.join(assetsDir, `highlight-${idx + 1}-${theme}.svg`), buildHighlightCardSvg(h, theme), "utf8");
     }
   });
 

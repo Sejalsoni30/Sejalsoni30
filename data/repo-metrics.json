@@ -1,0 +1,66 @@
+{
+  "username": "Sejalsoni30",
+  "totals": {
+    "totalPrs": 24,
+    "mergedPrs": 23,
+    "publicCommits": 571
+  },
+  "repos": [
+    {
+      "name": "CodeOrbit (DevGrowth)",
+      "repoUrl": "https://github.com/Sejalsoni30/CodeOrbit",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 17,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 17
+        }
+      ]
+    },
+    {
+      "name": "ShopSmart AI",
+      "repoUrl": "https://github.com/Sejalsoni30/ShopSmart-Ai",
+      "prs": 2,
+      "mergedPrs": 2,
+      "commits": 10,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 7
+        },
+        {
+          "login": "ShreyanshGupta205",
+          "contributions": 3
+        }
+      ]
+    },
+    {
+      "name": "VisionAI Studio",
+      "repoUrl": "https://github.com/Sejalsoni30/VisionAI-Video-Editor",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 50,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 50
+        }
+      ]
+    },
+    {
+      "name": "GuardRail Gate",
+      "repoUrl": "https://github.com/Sejalsoni30/GuardRail-Gate",
+      "prs": 1,
+      "mergedPrs": 1,
+      "commits": 20,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 20
+        }
+      ]
+    }
+  ]
+}
