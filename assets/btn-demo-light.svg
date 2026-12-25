@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="36" viewBox="0 0 208 36" role="img" aria-label="Live Demo ↗">
+  <style>
+    .btn { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+  <rect x="1" y="1" width="206" height="34" rx="8" fill="#0F766E" stroke="#0F766E" stroke-width="1.2" />
+  <text x="104" y="22.5" text-anchor="middle" class="btn">Live Demo ↗</text>
+</svg>

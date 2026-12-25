@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="120" viewBox="0 0 438 120" role="img" aria-label="GitHub Stats for Sejalsoni30">
+  <defs>
+    <linearGradient id="gsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="60%" stop-color="#133840" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <clipPath id="gsClip"><rect x="1" y="1" width="436" height="118" rx="12" /></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .hdr { font-size: 14px; font-weight: 800; fill: #FFFFFF; }
+    .dt { font-size: 10.5px; fill: #99F6E4; opacity: 0.85; }
+    .val { font-size: 17px; font-weight: 800; fill: #5EEAD4; }
+    .key { font-size: 11px; font-weight: 600; fill: #CBD5E1; }
+  </style>
+  <g clip-path="url(#gsClip)">
+    <rect x="0" y="0" width="438" height="120" fill="url(#gsBg)" />
+    <text x="22" y="34" class="sans hdr">GitHub Stats</text>
+    <text x="418" y="34" text-anchor="end" class="mono dt">sync 2026-12-25</text>
+    <text x="22" y="70" class="mono val">9</text>
+    <text x="22" y="89" class="sans key">Total Stars</text>
+    <text x="124" y="70" class="mono val">38</text>
+    <text x="124" y="89" class="sans key">Public Repos</text>
+    <text x="226" y="70" class="mono val">7</text>
+    <text x="226" y="89" class="sans key">Followers</text>
+    <text x="328" y="70" class="mono val">JavaScript</text>
+    <text x="328" y="89" class="sans key">Top Stack</text>
+  </g>
+  <rect x="1" y="1" width="436" height="118" rx="12" fill="none" stroke="#115E59" stroke-opacity="0.65" stroke-width="1.2" />
+</svg>

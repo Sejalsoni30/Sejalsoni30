@@ -1,4 +1,4 @@
-name: SEJAL.EXE Daily Universe
+name: Daily Bento Profile Refresh
 
 on:
   schedule:
@@ -24,8 +24,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  universe:
-    name: Refresh Universe State & SVGs
+  refresh:
+    name: Refresh Bento Cards, Stats & Daily State
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
@@ -42,33 +42,30 @@ jobs:
           FORCE_RARE: ${{ inputs.force_rare && '1' || '0' }}
         run: node scripts/build-universe.mjs
 
-      - name: Regenerate themed level SVGs
-        run: |
-          node scripts/generate-hero.mjs
-          node scripts/generate-identity.mjs
-          node scripts/generate-core.mjs
-          node scripts/generate-missions.mjs
-          node scripts/generate-pipeline.mjs
-          node scripts/generate-shutdown.mjs
-
-      - name: Refresh Live Signal from public GitHub API
+      - name: Generate Bento UI & project cards
         env:
           GH_USERNAME: Sejalsoni30
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/generate-signal.mjs
+        run: node scripts/generate-bento.mjs
 
-      - name: Render README dynamic blocks
+      - name: Generate dark-teal GitHub Stats & Top Languages cards
+        env:
+          GH_USERNAME: Sejalsoni30
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-stats-cards.mjs
+
+      - name: Render README sections
         run: node scripts/render-readme.mjs
 
       - name: Commit and push changes
         run: |
           if git diff --quiet assets/ data/ README.md; then
-            echo "Universe already up to date."
+            echo "Profile already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/ data/universe-state.json data/signal-state.json README.md
-          git commit -m "chore(universe): daily SEJAL.EXE state refresh"
+          git commit -m "chore: daily bento profile refresh"
           git pull --rebase origin main
           git push origin main

@@ -1,38 +1,58 @@
 [
   {
-    "code": "FILE-01",
-    "classification": "LLM SECURITY",
-    "name": "GuardRail-Gate",
-    "problem": "LLMs, RAG pipelines, and tool-using agents are exposed to prompt injection, jailbreaks, and data exfiltration.",
-    "built": "Multi-layer firewall inspecting inbound inputs and outbound JSON/SSE responses with allow, flag, sanitize, or block policies (fail-closed default).",
-    "stack": ["Python 3.12+", "LLM Security", "SSE", "Gemini / Upstream LLMs"],
-    "repoUrl": "https://github.com/Sejalsoni30/GuardRail-Gate",
-    "demoUrl": "https://guard-rail-gate.vercel.app",
-    "accent": "#EC4899",
-    "secondary": "#7C3AED"
+    "code": "FEATURED",
+    "featured": true,
+    "name": "CodeOrbit (DevGrowth)",
+    "description": [
+      "Developer career platform with 4-pillar Gemini ATS resume",
+      "scoring, quarterly roadmaps, velocity tracking & PDF export."
+    ],
+    "tags": ["React", "Gemini AI", "Firebase"],
+    "repoUrl": "https://github.com/Sejalsoni30/CodeOrbit",
+    "demoUrl": "https://client-ten-smoky-86.vercel.app",
+    "accent": "#0D9488",
+    "accentDark": "#2DD4BF"
   },
   {
-    "code": "FILE-02",
-    "classification": "REQUIREMENTS AI",
-    "name": "BRIEFREADY",
-    "problem": "Vague, unstructured client emails and chats turn unverified assumptions into scope drift before development starts.",
-    "built": "9-stage Gemini pipeline with SSE streaming, verbatim-quote Evidence Gate, ambiguity and contradiction detection, and editable Markdown/JSON export.",
-    "stack": ["TypeScript", "React 19", "Express", "Google Gemini", "Zod"],
-    "repoUrl": "https://github.com/Sejalsoni30/BRIEFREADY",
-    "demoUrl": "https://frontend-19dh.vercel.app",
-    "accent": "#3B82F6",
-    "secondary": "#06B6D4"
-  },
-  {
-    "code": "FILE-03",
-    "classification": "FULL-STACK AI",
-    "name": "ShopSmart-Ai",
-    "problem": "Finding and comparing products from natural-language needs and budgets takes slow manual searching across filters.",
-    "built": "Conversational shopping assistant using Gemini for context memory, category/price/rating filters, 4-product comparison, and a Demo Catalog fallback.",
-    "stack": ["React", "Vite", "Node.js", "Express", "Google Gemini"],
+    "code": "GENAI",
+    "featured": false,
+    "name": "ShopSmart AI",
+    "description": [
+      "AI-assisted product discovery with conversational Gemini",
+      "memory, budget filters, and 4-product comparison."
+    ],
+    "tags": ["React", "Node.js", "Gemini AI"],
     "repoUrl": "https://github.com/Sejalsoni30/ShopSmart-Ai",
     "demoUrl": "https://shop-smart-ai-murex.vercel.app/",
+    "accent": "#0891B2",
+    "accentDark": "#22D3EE"
+  },
+  {
+    "code": "STUDIO",
+    "featured": false,
+    "name": "VisionAI Studio",
+    "description": [
+      "Browser-based video editing studio with multi-panel UI,",
+      "Framer Motion animations, and Cloudinary media storage."
+    ],
+    "tags": ["React", "Tailwind", "Cloudinary"],
+    "repoUrl": "https://github.com/Sejalsoni30/VisionAI-Video-Editor",
+    "demoUrl": "https://vision-ai-video-editor.vercel.app",
+    "accent": "#6366F1",
+    "accentDark": "#818CF8"
+  },
+  {
+    "code": "SECURITY",
+    "featured": false,
+    "name": "GuardRail Gate",
+    "description": [
+      "Low-latency prompt-injection & jailbreak firewall for LLMs,",
+      "RAG pipelines & agents with allow/sanitize/block policies."
+    ],
+    "tags": ["Python", "LLM Security", "SSE"],
+    "repoUrl": "https://github.com/Sejalsoni30/GuardRail-Gate",
+    "demoUrl": "https://guard-rail-gate.vercel.app",
     "accent": "#7C3AED",
-    "secondary": "#06B6D4"
+    "accentDark": "#A855F7"
   }
 ]

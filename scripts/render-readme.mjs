@@ -31,36 +31,31 @@ function buildIssueUrl(puzzleId, choice) {
   return `https://github.com/${REPO_SLUG}/issues/new?${params.toString()}`;
 }
 
-function renderStateLineBlock(state) {
-  const rareTag = state.rare ? " · <strong>RARE SIGNAL</strong>" : "";
-  return `<sub><strong>SYS.STATE:</strong> <code>${escapeHtml(state.id)}</code> — ${escapeHtml(state.mood)}${rareTag} · <em>"${escapeHtml(state.quote)}"</em></sub>`;
-}
-
-function renderMissionsBlock(missions) {
-  const rows = missions.map((m, idx) => {
+function renderProjectsGridBlock(missions) {
+  const cells = missions.map((m, idx) => {
     const slot = idx + 1;
     const repo = escapeHtml(safeHttpUrl(m.repoUrl));
     const demo = safeHttpUrl(m.demoUrl);
-    const stackTags = m.stack.map((t) => `<code>${escapeHtml(t)}</code>`).join(" ");
-    const links = demo
-      ? `<a href="${escapeHtml(demo)}"><strong>Live Demo ↗</strong></a> &nbsp;·&nbsp; <a href="${repo}"><strong>Source Code ↗</strong></a>`
-      : `<a href="${repo}"><strong>Source Code ↗</strong></a>`;
+    const primaryHref = demo ? escapeHtml(demo) : repo;
+
+    const cardImg = `<a href="${primaryHref}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-${slot}-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-${slot}-light.svg" /><img src="./assets/card-${slot}-light.svg" width="100%" alt="${escapeHtml(m.name)}: ${escapeHtml(m.description.join(" "))}" /></picture></a>`;
+    const repoBtn = `<a href="${repo}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repo-light.svg" /><img src="./assets/btn-repo-light.svg" width="48%" alt="${escapeHtml(m.name)} GitHub Repository" /></picture></a>`;
+    const demoBtn = demo
+      ? `<a href="${escapeHtml(demo)}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg" /><img src="./assets/btn-demo-light.svg" width="48%" alt="${escapeHtml(m.name)} Live Demo" /></picture></a>`
+      : "";
 
     return [
-      `  <tr>`,
-      `    <td width="40%" valign="middle" align="center">`,
-      `      <a href="${repo}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mission-${slot}-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/mission-${slot}-light.svg" /><img src="./assets/mission-${slot}-dark.svg" width="100%" alt="${escapeHtml(m.code)}: ${escapeHtml(m.name)}" /></picture></a>`,
+      `    <td width="50%" valign="top">`,
+      `      ${cardImg}<br />`,
+      `      <div align="center">${repoBtn}&nbsp;${demoBtn}</div>`,
       `    </td>`,
-      `    <td width="60%" valign="top">`,
-      `      <strong>${escapeHtml(m.code)} · ${escapeHtml(m.name)}</strong><br />`,
-      `      <sub><strong>Problem:</strong> ${escapeHtml(m.problem)}</sub><br />`,
-      `      <sub><strong>Built:</strong> ${escapeHtml(m.built)}</sub><br />`,
-      `      <sub>${stackTags}</sub><br />`,
-      `      <sub>${links}</sub>`,
-      `    </td>`,
-      `  </tr>`,
     ].join("\n");
   });
+
+  const rows = [];
+  for (let i = 0; i < cells.length; i += 2) {
+    rows.push(`  <tr>\n${cells.slice(i, i + 2).join("\n")}\n  </tr>`);
+  }
 
   return [`<table width="100%">`, ...rows, `</table>`].join("\n");
 }
@@ -93,7 +88,7 @@ function renderGameBlock(puzzles, gameState) {
               `| ${i + 1} | [@${user}](https://github.com/${user}) | ${Number(score)} |`
           ),
         ].join("\n")
-      : `_No challengers on the board yet — crack Puzzle #${puzzle.id} to claim #1._`;
+      : `_No challengers yet — solve Puzzle #${puzzle.id} to claim #1._`;
 
   const last = gameState.lastActivity ? ` · Last: ${escapeHtml(gameState.lastActivity)}` : "";
 
@@ -106,17 +101,18 @@ function renderGameBlock(puzzles, gameState) {
     ``,
     optionLines,
     ``,
-    `<p>Pick your answer to open a pre-filled GitHub issue — a bot grades it, replies, closes the issue, and loads the next puzzle:</p>`,
+    `<p>Click an answer to open a pre-filled GitHub issue — a workflow checks it, replies, closes the issue, and updates the leaderboard:</p>`,
     `<p>${optionButtons.join(" &nbsp;&nbsp; ")}</p>`,
-    ``,
-    `<details>`,
-    `  <summary><strong>Top 10 Leaderboard</strong> (${Number(gameState.totalSolved) || 0} cleared${last})</summary>`,
-    `  <br />`,
     ``,
     leaderboardTable,
     ``,
-    `</details>`,
+    `<sub>${Number(gameState.totalSolved) || 0} cleared${last}</sub>`,
   ].join("\n");
+}
+
+function renderStateLineBlock(state) {
+  const rareTag = state.rare ? " · <strong>RARE SIGNAL</strong>" : "";
+  return `<sub><strong>Daily Universe State:</strong> <code>${escapeHtml(state.id)}</code> — ${escapeHtml(state.mood)}${rareTag} · <em>"${escapeHtml(state.quote)}"</em></sub>`;
 }
 
 function renderSignalLinksBlock(signalState) {
@@ -130,7 +126,7 @@ function renderSignalLinksBlock(signalState) {
     const live = demo ? ` (<a href="${escapeHtml(demo)}">live ↗</a>)` : "";
     return `<a href="${repo}"><code>${escapeHtml(r.fullName)}</code></a>${live} · ${escapeHtml(r.pushedDate)}`;
   });
-  return `<sub><strong>Latest signals:</strong> ${items.join(" &nbsp;|&nbsp; ")}</sub>`;
+  return `<sub><strong>Recent public pushes:</strong> ${items.join(" &nbsp;|&nbsp; ")}</sub>`;
 }
 
 function main() {
@@ -142,13 +138,13 @@ function main() {
   const signalState = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "signal-state.json"), "utf8"));
 
   let readme = fs.readFileSync(readmePath, "utf8").replace(/^\uFEFF/, "");
-  readme = replaceMarkerBlock(readme, "UNIVERSE-STATE", renderStateLineBlock(state));
-  readme = replaceMarkerBlock(readme, "MISSION-FILES", renderMissionsBlock(missions));
+  readme = replaceMarkerBlock(readme, "FEATURED-GRID", renderProjectsGridBlock(missions));
   readme = replaceMarkerBlock(readme, "BEAT-THE-AI", renderGameBlock(puzzles, gameState));
+  readme = replaceMarkerBlock(readme, "UNIVERSE-STATE", renderStateLineBlock(state));
   readme = replaceMarkerBlock(readme, "LIVE-SIGNAL", renderSignalLinksBlock(signalState));
 
   fs.writeFileSync(readmePath, readme, "utf8");
-  console.log(`Rendered SEJAL.EXE README (state=${state.id}, puzzle=#${gameState.currentPuzzleId}).`);
+  console.log(`Rendered clean Bento README (state=${state.id}, puzzle=#${gameState.currentPuzzleId}).`);
 }
 
 main();

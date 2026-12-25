@@ -1,13 +1,19 @@
 {
   "syncedDate": "2026-12-25",
-  "publicRepos": 39,
-  "followers": 7,
   "latest": [
+    {
+      "name": "Aangan",
+      "fullName": "Aangan",
+      "language": "TypeScript",
+      "pushedDate": "2026-12-25",
+      "htmlUrl": "https://github.com/Sejalsoni30/Aangan",
+      "homepage": ""
+    },
     {
       "name": "ContractLens",
       "fullName": "ContractLens",
       "language": "JavaScript",
-      "pushedDate": "2026-12-24",
+      "pushedDate": "2026-12-25",
       "htmlUrl": "https://github.com/Sejalsoni30/ContractLens",
       "homepage": "https://contract-lens-delta.vercel.app/"
     },
@@ -26,14 +32,6 @@
       "pushedDate": "2026-12-23",
       "htmlUrl": "https://github.com/Sejalsoni30/Blinkit",
       "homepage": "https://blinkit-eosin-eight.vercel.app/"
-    },
-    {
-      "name": "ShikshaLoop-",
-      "fullName": "ShikshaLoop-",
-      "language": "JavaScript",
-      "pushedDate": "2026-12-22",
-      "htmlUrl": "https://github.com/Sejalsoni30/ShikshaLoop-",
-      "homepage": "https://client-4j1d-git-main-sejalsoni30s-projects.vercel.app/"
     }
   ]
 }

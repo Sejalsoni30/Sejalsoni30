@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="120" viewBox="0 0 438 120" role="img" aria-label="Top Languages across Sejalsoni30 public repositories">
+  <defs>
+    <linearGradient id="tlBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#114B47" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <clipPath id="tlClip"><rect x="1" y="1" width="436" height="118" rx="12" /></clipPath>
+    <clipPath id="tlBar"><rect x="22" y="56" width="394" height="8" rx="4" /></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .hdr { font-size: 14px; font-weight: 800; fill: #FFFFFF; }
+    .sub { font-size: 10.5px; fill: #A7F3D0; opacity: 0.85; }
+    .lg { font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+  </style>
+  <g clip-path="url(#tlClip)">
+    <rect x="0" y="0" width="438" height="120" fill="url(#tlBg)" />
+    <text x="22" y="34" class="sans hdr">Top Languages</text>
+    <text x="418" y="34" text-anchor="end" class="mono sub">38 public repos</text>
+    <g clip-path="url(#tlBar)">
+      <rect x="22" y="56" width="394" height="8" fill="#1E293B" />
+      <rect x="22" y="56" width="176" height="8" fill="#FBBF24" /><rect x="198" y="56" width="164" height="8" fill="#38BDF8" /><rect x="362" y="56" width="43" height="8" fill="#A78BFA" /><rect x="405" y="56" width="11" height="8" fill="#FB7185" />
+    </g>
+    <circle cx="26" cy="88" r="4" fill="#FBBF24" /><text x="34" y="92" class="mono lg">JavaScript 45%</text>
+    <circle cx="127" cy="88" r="4" fill="#38BDF8" /><text x="135" y="92" class="mono lg">TypeScript 42%</text>
+    <circle cx="228" cy="88" r="4" fill="#A78BFA" /><text x="236" y="92" class="mono lg">Python 11%</text>
+    <circle cx="329" cy="88" r="4" fill="#FB7185" /><text x="337" y="92" class="mono lg">HTML 3%</text>
+  </g>
+  <rect x="1" y="1" width="436" height="118" rx="12" fill="none" stroke="#115E59" stroke-opacity="0.65" stroke-width="1.2" />
+</svg>
