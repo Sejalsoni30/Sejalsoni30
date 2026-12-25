@@ -4,7 +4,7 @@
     "publicRepos": 40,
     "totalPrs": 24,
     "mergedPrs": 23,
-    "publicCommits": 572
+    "publicCommits": 577
   },
   "repos": [
     {
@@ -66,6 +66,25 @@
   ],
   "allRepos": [
     {
+      "name": "Sejal-Portfolio",
+      "fullName": "Sejalsoni30/Sejal-Portfolio",
+      "repoUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
+      "homepageUrl": "https://sejalsoni.xyz/",
+      "language": "JavaScript",
+      "stars": 10,
+      "isFork": false,
+      "pushedDate": "2026-12-25",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 83,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 83
+        }
+      ]
+    },
+    {
       "name": "Sejalsoni30",
       "fullName": "Sejalsoni30/Sejalsoni30",
       "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
@@ -76,7 +95,7 @@
       "pushedDate": "2026-12-25",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 26,
+      "commits": 27,
       "contributors": [
         {
           "login": "Sejalsoni30",
@@ -123,31 +142,12 @@
       ]
     },
     {
-      "name": "Sejal-Portfolio",
-      "fullName": "Sejalsoni30/Sejal-Portfolio",
-      "repoUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
-      "homepageUrl": "https://sejalsoni.xyz/",
-      "language": "JavaScript",
-      "stars": 9,
-      "isFork": false,
-      "pushedDate": "2026-12-24",
-      "prs": 0,
-      "mergedPrs": 0,
-      "commits": 79,
-      "contributors": [
-        {
-          "login": "Sejalsoni30",
-          "contributions": 79
-        }
-      ]
-    },
-    {
       "name": "Blinkit",
       "fullName": "Sejalsoni30/Blinkit",
       "repoUrl": "https://github.com/Sejalsoni30/Blinkit",
       "homepageUrl": "https://blinkit-eosin-eight.vercel.app/",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "isFork": false,
       "pushedDate": "2026-12-23",
       "prs": 3,

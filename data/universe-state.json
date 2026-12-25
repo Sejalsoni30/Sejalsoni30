@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "timeZone": "Asia/Kolkata",
-  "previousId": "SIGNAL_BOOST",
-  "id": "HARDENING",
-  "label": "HARDENING",
-  "mood": "security & guardrails",
-  "accent": "#7C3AED",
-  "secondary": "#EC4899",
-  "heroMessage": "Validating untrusted inputs at the boundary and failing closed.",
-  "quote": "Defense in depth starts with simple, strict rules.",
+  "previousId": "HARDENING",
+  "id": "NEON_DEBUG",
+  "label": "NEON DEBUG",
+  "mood": "root-cause hunting",
+  "accent": "#EC4899",
+  "secondary": "#7C3AED",
+  "heroMessage": "Tracing one stubborn edge case all the way down to the wire.",
+  "quote": "Every bug tells the truth once you read the logs.",
   "rare": false
 }

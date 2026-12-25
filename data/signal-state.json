@@ -1,6 +1,14 @@
 {
-  "syncedDate": "2026-12-25",
+  "syncedDate": "2026-12-26",
   "latest": [
+    {
+      "name": "Sejal-Portfolio",
+      "fullName": "Sejal-Portfolio",
+      "language": "JavaScript",
+      "pushedDate": "2026-12-25",
+      "htmlUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
+      "homepage": "https://sejalsoni.xyz/"
+    },
     {
       "name": "Aangan",
       "fullName": "Aangan",
@@ -16,14 +24,6 @@
       "pushedDate": "2026-12-25",
       "htmlUrl": "https://github.com/Sejalsoni30/ContractLens",
       "homepage": "https://contract-lens-delta.vercel.app/"
-    },
-    {
-      "name": "Sejal-Portfolio",
-      "fullName": "Sejal-Portfolio",
-      "language": "JavaScript",
-      "pushedDate": "2026-12-24",
-      "htmlUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
-      "homepage": "https://sejalsoni.xyz/"
     },
     {
       "name": "Blinkit",
