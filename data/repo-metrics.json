@@ -66,6 +66,25 @@
   ],
   "allRepos": [
     {
+      "name": "Sejalsoni30",
+      "fullName": "Sejalsoni30/Sejalsoni30",
+      "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
+      "homepageUrl": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2026-12-26",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 28,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 23
+        }
+      ]
+    },
+    {
       "name": "Sejal-Portfolio",
       "fullName": "Sejalsoni30/Sejal-Portfolio",
       "repoUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
@@ -81,25 +100,6 @@
         {
           "login": "Sejalsoni30",
           "contributions": 83
-        }
-      ]
-    },
-    {
-      "name": "Sejalsoni30",
-      "fullName": "Sejalsoni30/Sejalsoni30",
-      "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
-      "homepageUrl": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "isFork": false,
-      "pushedDate": "2026-12-25",
-      "prs": 0,
-      "mergedPrs": 0,
-      "commits": 27,
-      "contributors": [
-        {
-          "login": "Sejalsoni30",
-          "contributions": 23
         }
       ]
     },

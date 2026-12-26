@@ -82,8 +82,8 @@
 
 | # | Repository | Language | Stars | PRs | Commits | Coordinators / Contributors | Updated |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: |
-| 1 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 10 | 0 | 83 | [@Sejalsoni30](https://github.com/Sejalsoni30) (83) | 2026-12-25 |
-| 2 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 27 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-25 |
+| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 28 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-26 |
+| 2 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 10 | 0 | 83 | [@Sejalsoni30](https://github.com/Sejalsoni30) (83) | 2026-12-25 |
 | 3 | [Aangan](https://github.com/Sejalsoni30/Aangan) | TypeScript | 0 | 0 | 4 | [@Sejalsoni30](https://github.com/Sejalsoni30) (4) | 2026-12-25 |
 | 4 | [ContractLens](https://github.com/Sejalsoni30/ContractLens) · [Live ↗](https://contract-lens-delta.vercel.app/) | JavaScript | 0 | 0 | 14 | [@Sejalsoni30](https://github.com/Sejalsoni30) (14) | 2026-12-25 |
 | 5 | [Blinkit](https://github.com/Sejalsoni30/Blinkit) · [Live ↗](https://blinkit-eosin-eight.vercel.app/) | TypeScript | 1 | 3 | 26 | [@Sejalsoni30](https://github.com/Sejalsoni30) (26) | 2026-12-23 |
