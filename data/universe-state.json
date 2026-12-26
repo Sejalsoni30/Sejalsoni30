@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timeZone": "Asia/Kolkata",
-  "previousId": "HARDENING",
-  "id": "NEON_DEBUG",
-  "label": "NEON DEBUG",
-  "mood": "root-cause hunting",
-  "accent": "#EC4899",
-  "secondary": "#7C3AED",
-  "heroMessage": "Tracing one stubborn edge case all the way down to the wire.",
-  "quote": "Every bug tells the truth once you read the logs.",
+  "previousId": "NEON_DEBUG",
+  "id": "GEMINI_SYNC",
+  "label": "GEMINI SYNC",
+  "mood": "structured AI pipelines",
+  "accent": "#7C3AED",
+  "secondary": "#06B6D4",
+  "heroMessage": "Wiring Google Gemini into real apps with strict schemas and guardrails.",
+  "quote": "Treat prompts like contracts, not guesses.",
   "rare": false
 }

@@ -1,6 +1,14 @@
 {
-  "syncedDate": "2026-12-26",
+  "syncedDate": "2026-12-27",
   "latest": [
+    {
+      "name": "GaliPark-",
+      "fullName": "GaliPark-",
+      "language": "JavaScript",
+      "pushedDate": "2026-12-26",
+      "htmlUrl": "https://github.com/Sejalsoni30/GaliPark-",
+      "homepage": "https://gali-park.vercel.app/"
+    },
     {
       "name": "Aangan",
       "fullName": "Aangan",
@@ -24,14 +32,6 @@
       "pushedDate": "2026-12-25",
       "htmlUrl": "https://github.com/Sejalsoni30/ContractLens",
       "homepage": "https://contract-lens-delta.vercel.app/"
-    },
-    {
-      "name": "Blinkit",
-      "fullName": "Blinkit",
-      "language": "TypeScript",
-      "pushedDate": "2026-12-23",
-      "htmlUrl": "https://github.com/Sejalsoni30/Blinkit",
-      "homepage": "https://blinkit-eosin-eight.vercel.app/"
     }
   ]
 }
