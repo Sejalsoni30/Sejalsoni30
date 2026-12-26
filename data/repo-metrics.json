@@ -4,7 +4,7 @@
     "publicRepos": 40,
     "totalPrs": 24,
     "mergedPrs": 23,
-    "publicCommits": 577
+    "publicCommits": 590
   },
   "repos": [
     {
@@ -66,6 +66,25 @@
   ],
   "allRepos": [
     {
+      "name": "Aangan",
+      "fullName": "Sejalsoni30/Aangan",
+      "repoUrl": "https://github.com/Sejalsoni30/Aangan",
+      "homepageUrl": "https://aangan-delta.vercel.app/",
+      "language": "TypeScript",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2026-12-26",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 17,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 17
+        }
+      ]
+    },
+    {
       "name": "Sejalsoni30",
       "fullName": "Sejalsoni30/Sejalsoni30",
       "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
@@ -76,7 +95,7 @@
       "pushedDate": "2026-12-26",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 28,
+      "commits": 29,
       "contributors": [
         {
           "login": "Sejalsoni30",
@@ -100,25 +119,6 @@
         {
           "login": "Sejalsoni30",
           "contributions": 83
-        }
-      ]
-    },
-    {
-      "name": "Aangan",
-      "fullName": "Sejalsoni30/Aangan",
-      "repoUrl": "https://github.com/Sejalsoni30/Aangan",
-      "homepageUrl": "",
-      "language": "TypeScript",
-      "stars": 0,
-      "isFork": false,
-      "pushedDate": "2026-12-25",
-      "prs": 0,
-      "mergedPrs": 0,
-      "commits": 4,
-      "contributors": [
-        {
-          "login": "Sejalsoni30",
-          "contributions": 4
         }
       ]
     },

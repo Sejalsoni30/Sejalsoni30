@@ -2,20 +2,20 @@
   "syncedDate": "2026-12-26",
   "latest": [
     {
+      "name": "Aangan",
+      "fullName": "Aangan",
+      "language": "TypeScript",
+      "pushedDate": "2026-12-26",
+      "htmlUrl": "https://github.com/Sejalsoni30/Aangan",
+      "homepage": "https://aangan-delta.vercel.app/"
+    },
+    {
       "name": "Sejal-Portfolio",
       "fullName": "Sejal-Portfolio",
       "language": "JavaScript",
       "pushedDate": "2026-12-25",
       "htmlUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
       "homepage": "https://sejalsoni.xyz/"
-    },
-    {
-      "name": "Aangan",
-      "fullName": "Aangan",
-      "language": "TypeScript",
-      "pushedDate": "2026-12-25",
-      "htmlUrl": "https://github.com/Sejalsoni30/Aangan",
-      "homepage": ""
     },
     {
       "name": "ContractLens",
