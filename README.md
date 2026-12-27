@@ -82,8 +82,8 @@
 
 | # | Repository | Language | Stars | PRs | Commits | Coordinators / Contributors | Updated |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: |
-| 1 | [GaliPark-](https://github.com/Sejalsoni30/GaliPark-) · [Live ↗](https://gali-park.vercel.app/) | JavaScript | 0 | 0 | 15 | [@Sejalsoni30](https://github.com/Sejalsoni30) (15) | 2026-12-26 |
-| 2 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 30 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-26 |
+| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 31 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-27 |
+| 2 | [GaliPark-](https://github.com/Sejalsoni30/GaliPark-) · [Live ↗](https://gali-park.vercel.app/) | JavaScript | 0 | 0 | 15 | [@Sejalsoni30](https://github.com/Sejalsoni30) (15) | 2026-12-26 |
 | 3 | [Aangan](https://github.com/Sejalsoni30/Aangan) · [Live ↗](https://aangan-delta.vercel.app/) | TypeScript | 0 | 0 | 17 | [@Sejalsoni30](https://github.com/Sejalsoni30) (17) | 2026-12-26 |
 | 4 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 10 | 0 | 83 | [@Sejalsoni30](https://github.com/Sejalsoni30) (83) | 2026-12-25 |
 | 5 | [ContractLens](https://github.com/Sejalsoni30/ContractLens) · [Live ↗](https://contract-lens-delta.vercel.app/) | JavaScript | 0 | 0 | 14 | [@Sejalsoni30](https://github.com/Sejalsoni30) (14) | 2026-12-25 |
