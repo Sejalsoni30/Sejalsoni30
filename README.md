@@ -82,8 +82,8 @@
 
 | # | Repository | Language | Stars | PRs | Commits | Coordinators / Contributors | Updated |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: |
-| 1 | [SpendSaathi](https://github.com/Sejalsoni30/SpendSaathi) · [Live ↗](https://spend-saathi.vercel.app/) | TypeScript | 0 | 0 | 18 | [@Sejalsoni30](https://github.com/Sejalsoni30) (18) | 2026-12-27 |
-| 2 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 32 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-27 |
+| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 33 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-27 |
+| 2 | [SpendSaathi](https://github.com/Sejalsoni30/SpendSaathi) · [Live ↗](https://spend-saathi.vercel.app/) | TypeScript | 0 | 0 | 18 | [@Sejalsoni30](https://github.com/Sejalsoni30) (18) | 2026-12-27 |
 | 3 | [GaliPark-](https://github.com/Sejalsoni30/GaliPark-) · [Live ↗](https://gali-park.vercel.app/) | JavaScript | 0 | 0 | 15 | [@Sejalsoni30](https://github.com/Sejalsoni30) (15) | 2026-12-26 |
 | 4 | [Aangan](https://github.com/Sejalsoni30/Aangan) · [Live ↗](https://aangan-delta.vercel.app/) | TypeScript | 0 | 0 | 17 | [@Sejalsoni30](https://github.com/Sejalsoni30) (17) | 2026-12-26 |
 | 5 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 10 | 0 | 83 | [@Sejalsoni30](https://github.com/Sejalsoni30) (83) | 2026-12-25 |
@@ -109,7 +109,7 @@
 | 25 | [ChartTrap](https://github.com/Sejalsoni30/ChartTrap) | Python | 0 | 0 | 1 | [@Sejalsoni30](https://github.com/Sejalsoni30) (1) | 2026-11-20 |
 | 26 | [Breezy_City](https://github.com/Sejalsoni30/Breezy_City) · [Live ↗](https://breezy-city-51hh.onrender.com/) | TypeScript | 0 | 0 | 14 | [@Sejalsoni30](https://github.com/Sejalsoni30) (14) | 2026-11-19 |
 | 27 | [AgroSenseAI](https://github.com/Sejalsoni30/AgroSenseAI) · [Live ↗](https://agro-sense-ai-beta.vercel.app/) | TypeScript | 0 | 0 | 17 | [@Sejalsoni30](https://github.com/Sejalsoni30) (17) | 2026-10-31 |
-| 28 | [NetSentry-6G](https://github.com/Sejalsoni30/NetSentry-6G) · [Live ↗](https://net-sentry-6-g.vercel.app/) | TypeScript | 0 | 0 | 0 | — | 2026-10-30 |
+| 28 | [NetSentry-6G](https://github.com/Sejalsoni30/NetSentry-6G) · [Live ↗](https://net-sentry-6-g.vercel.app/) | TypeScript | 0 | 0 | 7 | [@Sejalsoni30](https://github.com/Sejalsoni30) (7) | 2026-10-30 |
 | 29 | [Task_Manager](https://github.com/Sejalsoni30/Task_Manager) | JavaScript | 0 | 0 | 6 | [@Sejalsoni30](https://github.com/Sejalsoni30) (6) | 2026-10-29 |
 | 30 | [Zendesk](https://github.com/Sejalsoni30/Zendesk) · [Live ↗](https://frontend-kohl-iota-58.vercel.app/) | TypeScript | 0 | 0 | 11 | [@Sejalsoni30](https://github.com/Sejalsoni30) (11) | 2026-10-28 |
 | 31 | [AURELIA](https://github.com/Sejalsoni30/AURELIA) · [Live ↗](https://sejalsoni30.github.io/AURELIA/) | JavaScript | 0 | 0 | 5 | [@Sejalsoni30](https://github.com/Sejalsoni30) (5) | 2026-10-27 |

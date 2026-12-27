@@ -66,6 +66,25 @@
   ],
   "allRepos": [
     {
+      "name": "Sejalsoni30",
+      "fullName": "Sejalsoni30/Sejalsoni30",
+      "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
+      "homepageUrl": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2026-12-27",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 33,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 23
+        }
+      ]
+    },
+    {
       "name": "SpendSaathi",
       "fullName": "Sejalsoni30/SpendSaathi",
       "repoUrl": "https://github.com/Sejalsoni30/SpendSaathi",
@@ -81,25 +100,6 @@
         {
           "login": "Sejalsoni30",
           "contributions": 18
-        }
-      ]
-    },
-    {
-      "name": "Sejalsoni30",
-      "fullName": "Sejalsoni30/Sejalsoni30",
-      "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
-      "homepageUrl": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "isFork": false,
-      "pushedDate": "2026-12-27",
-      "prs": 0,
-      "mergedPrs": 0,
-      "commits": 32,
-      "contributors": [
-        {
-          "login": "Sejalsoni30",
-          "contributions": 23
         }
       ]
     },
@@ -597,8 +597,13 @@
       "pushedDate": "2026-10-30",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 0,
-      "contributors": []
+      "commits": 7,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 7
+        }
+      ]
     },
     {
       "name": "Task_Manager",
