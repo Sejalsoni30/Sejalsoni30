@@ -1,10 +1,10 @@
 {
   "username": "Sejalsoni30",
   "totals": {
-    "publicRepos": 40,
+    "publicRepos": 41,
     "totalPrs": 24,
     "mergedPrs": 23,
-    "publicCommits": 591
+    "publicCommits": 609
   },
   "repos": [
     {
@@ -66,6 +66,25 @@
   ],
   "allRepos": [
     {
+      "name": "SpendSaathi",
+      "fullName": "Sejalsoni30/SpendSaathi",
+      "repoUrl": "https://github.com/Sejalsoni30/SpendSaathi",
+      "homepageUrl": "https://spend-saathi.vercel.app/",
+      "language": "TypeScript",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2026-12-27",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 18,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 18
+        }
+      ]
+    },
+    {
       "name": "Sejalsoni30",
       "fullName": "Sejalsoni30/Sejalsoni30",
       "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
@@ -76,7 +95,7 @@
       "pushedDate": "2026-12-27",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 31,
+      "commits": 32,
       "contributors": [
         {
           "login": "Sejalsoni30",
@@ -578,13 +597,8 @@
       "pushedDate": "2026-10-30",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 7,
-      "contributors": [
-        {
-          "login": "Sejalsoni30",
-          "contributions": 7
-        }
-      ]
+      "commits": 0,
+      "contributors": []
     },
     {
       "name": "Task_Manager",
