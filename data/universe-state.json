@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "timeZone": "Asia/Kolkata",
-  "previousId": "GEMINI_SYNC",
-  "id": "CLEAN_DIFF",
-  "label": "CLEAN DIFF",
-  "mood": "refactoring & clarity",
-  "accent": "#06B6D4",
-  "secondary": "#3B82F6",
-  "heroMessage": "Deleting fragile code and keeping the surface area tiny.",
-  "quote": "Clarity beats cleverness every single deploy.",
+  "previousId": "CLEAN_DIFF",
+  "id": "GEMINI_SYNC",
+  "label": "GEMINI SYNC",
+  "mood": "structured AI pipelines",
+  "accent": "#7C3AED",
+  "secondary": "#06B6D4",
+  "heroMessage": "Wiring Google Gemini into real apps with strict schemas and guardrails.",
+  "quote": "Treat prompts like contracts, not guesses.",
   "rare": false
 }

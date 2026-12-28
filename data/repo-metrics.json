@@ -1,10 +1,10 @@
 {
   "username": "Sejalsoni30",
   "totals": {
-    "publicRepos": 41,
+    "publicRepos": 42,
     "totalPrs": 24,
     "mergedPrs": 23,
-    "publicCommits": 609
+    "publicCommits": 620
   },
   "repos": [
     {
@@ -66,6 +66,25 @@
   ],
   "allRepos": [
     {
+      "name": "Parda",
+      "fullName": "Sejalsoni30/Parda",
+      "repoUrl": "https://github.com/Sejalsoni30/Parda",
+      "homepageUrl": "",
+      "language": "Python",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2026-12-28",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 11,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 11
+        }
+      ]
+    },
+    {
       "name": "Sejalsoni30",
       "fullName": "Sejalsoni30/Sejalsoni30",
       "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
@@ -76,7 +95,7 @@
       "pushedDate": "2026-12-28",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 34,
+      "commits": 35,
       "contributors": [
         {
           "login": "Sejalsoni30",

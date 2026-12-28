@@ -1,6 +1,14 @@
 {
-  "syncedDate": "2026-12-28",
+  "syncedDate": "2026-12-29",
   "latest": [
+    {
+      "name": "Parda",
+      "fullName": "Parda",
+      "language": "Python",
+      "pushedDate": "2026-12-28",
+      "htmlUrl": "https://github.com/Sejalsoni30/Parda",
+      "homepage": ""
+    },
     {
       "name": "SpendSaathi",
       "fullName": "SpendSaathi",
@@ -24,14 +32,6 @@
       "pushedDate": "2026-12-26",
       "htmlUrl": "https://github.com/Sejalsoni30/Aangan",
       "homepage": "https://aangan-delta.vercel.app/"
-    },
-    {
-      "name": "Sejal-Portfolio",
-      "fullName": "Sejal-Portfolio",
-      "language": "JavaScript",
-      "pushedDate": "2026-12-25",
-      "htmlUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
-      "homepage": "https://sejalsoni.xyz/"
     }
   ]
 }
