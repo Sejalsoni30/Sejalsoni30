@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timeZone": "Asia/Kolkata",
-  "previousId": "CLEAN_DIFF",
-  "id": "GEMINI_SYNC",
-  "label": "GEMINI SYNC",
-  "mood": "structured AI pipelines",
+  "previousId": "GEMINI_SYNC",
+  "id": "DEEP_ORBIT",
+  "label": "DEEP ORBIT",
+  "mood": "systems architecture focus",
   "accent": "#7C3AED",
-  "secondary": "#06B6D4",
-  "heroMessage": "Wiring Google Gemini into real apps with strict schemas and guardrails.",
-  "quote": "Treat prompts like contracts, not guesses.",
+  "secondary": "#3B82F6",
+  "heroMessage": "Zooming out to draw clean boundaries before writing line one.",
+  "quote": "Good architecture makes hard changes feel boring.",
   "rare": false
 }

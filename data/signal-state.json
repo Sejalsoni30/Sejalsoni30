@@ -1,11 +1,19 @@
 {
-  "syncedDate": "2026-12-29",
+  "syncedDate": "2026-12-30",
   "latest": [
+    {
+      "name": "Sejal-Portfolio",
+      "fullName": "Sejal-Portfolio",
+      "language": "JavaScript",
+      "pushedDate": "2026-12-29",
+      "htmlUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
+      "homepage": "https://sejalsoni.xyz/"
+    },
     {
       "name": "Parda",
       "fullName": "Parda",
       "language": "Python",
-      "pushedDate": "2026-12-28",
+      "pushedDate": "2026-12-29",
       "htmlUrl": "https://github.com/Sejalsoni30/Parda",
       "homepage": ""
     },
@@ -24,14 +32,6 @@
       "pushedDate": "2026-12-26",
       "htmlUrl": "https://github.com/Sejalsoni30/GaliPark-",
       "homepage": "https://gali-park.vercel.app/"
-    },
-    {
-      "name": "Aangan",
-      "fullName": "Aangan",
-      "language": "TypeScript",
-      "pushedDate": "2026-12-26",
-      "htmlUrl": "https://github.com/Sejalsoni30/Aangan",
-      "homepage": "https://aangan-delta.vercel.app/"
     }
   ]
 }
