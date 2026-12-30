@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "timeZone": "Asia/Kolkata",
-  "previousId": "GEMINI_SYNC",
-  "id": "DEEP_ORBIT",
-  "label": "DEEP ORBIT",
-  "mood": "systems architecture focus",
-  "accent": "#7C3AED",
-  "secondary": "#3B82F6",
-  "heroMessage": "Zooming out to draw clean boundaries before writing line one.",
-  "quote": "Good architecture makes hard changes feel boring.",
-  "rare": false
+  "previousId": "DEEP_ORBIT",
+  "id": "ECLIPSE_ANOMALY",
+  "label": "ECLIPSE ANOMALY",
+  "mood": "rare universe alignment",
+  "accent": "#EC4899",
+  "secondary": "#06B6D4",
+  "heroMessage": "Rare signal detected — blue, violet, and pink synced in orbit.",
+  "quote": "Curiosity found a hidden orbit. Enjoy the rare boot.",
+  "rare": true
 }

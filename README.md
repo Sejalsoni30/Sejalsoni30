@@ -82,7 +82,7 @@
 
 | # | Repository | Language | Stars | PRs | Commits | Coordinators / Contributors | Updated |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: |
-| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 38 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-30 |
+| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 39 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2026-12-30 |
 | 2 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 10 | 0 | 85 | [@Sejalsoni30](https://github.com/Sejalsoni30) (85) | 2026-12-29 |
 | 3 | [Parda](https://github.com/Sejalsoni30/Parda) | Python | 0 | 0 | 17 | [@Sejalsoni30](https://github.com/Sejalsoni30) (17) | 2026-12-29 |
 | 4 | [SpendSaathi](https://github.com/Sejalsoni30/SpendSaathi) · [Live ↗](https://spend-saathi.vercel.app/) | TypeScript | 0 | 0 | 18 | [@Sejalsoni30](https://github.com/Sejalsoni30) (18) | 2026-12-27 |
