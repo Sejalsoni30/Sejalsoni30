@@ -1,6 +1,14 @@
 {
-  "syncedDate": "2026-12-31",
+  "syncedDate": "2027-01-01",
   "latest": [
+    {
+      "name": "AgroSenseAI",
+      "fullName": "AgroSenseAI",
+      "language": "TypeScript",
+      "pushedDate": "2026-12-31",
+      "htmlUrl": "https://github.com/Sejalsoni30/AgroSenseAI",
+      "homepage": "https://agro-sense-ai-beta.vercel.app/"
+    },
     {
       "name": "Sejal-Portfolio",
       "fullName": "Sejal-Portfolio",
@@ -24,14 +32,6 @@
       "pushedDate": "2026-12-27",
       "htmlUrl": "https://github.com/Sejalsoni30/SpendSaathi",
       "homepage": "https://spend-saathi.vercel.app/"
-    },
-    {
-      "name": "GaliPark-",
-      "fullName": "GaliPark-",
-      "language": "JavaScript",
-      "pushedDate": "2026-12-26",
-      "htmlUrl": "https://github.com/Sejalsoni30/GaliPark-",
-      "homepage": "https://gali-park.vercel.app/"
     }
   ]
 }

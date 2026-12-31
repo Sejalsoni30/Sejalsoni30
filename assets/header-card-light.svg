@@ -38,10 +38,10 @@
     <!-- Live Daily Mode Pill (top right) -->
     <rect x="658" y="22" width="218" height="26" rx="13" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="1" />
     <circle cx="674" cy="35" r="4" fill="#0F766E" class="pulse" />
-    <text x="773" y="39" text-anchor="middle" class="mono pill">MODE: ECLIPSE ANOMALY</text>
+    <text x="773" y="39" text-anchor="middle" class="mono pill">MODE: NIGHT SHIP</text>
 
     <!-- Status Line -->
-    <text x="138" y="114" class="mono sub" style="font-size:11.5px;">B.Tech CSE Graduate · &quot;Curiosity found a hidden orbit. Enjoy the rare boot.&quot;</text>
+    <text x="138" y="114" class="mono sub" style="font-size:11.5px;">B.Tech CSE Graduate · &quot;One more test before calling it a night.&quot;</text>
   </g>
   <rect x="1" y="1" width="898" height="136" rx="14" fill="none" stroke="#D0D7DE" stroke-width="1.5" />
 </svg>

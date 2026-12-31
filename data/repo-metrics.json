@@ -4,7 +4,7 @@
     "publicRepos": 42,
     "totalPrs": 24,
     "mergedPrs": 23,
-    "publicCommits": 628
+    "publicCommits": 633
   },
   "repos": [
     {
@@ -66,6 +66,25 @@
   ],
   "allRepos": [
     {
+      "name": "AgroSenseAI",
+      "fullName": "Sejalsoni30/AgroSenseAI",
+      "repoUrl": "https://github.com/Sejalsoni30/AgroSenseAI",
+      "homepageUrl": "https://agro-sense-ai-beta.vercel.app/",
+      "language": "TypeScript",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2026-12-31",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 22,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 22
+        }
+      ]
+    },
+    {
       "name": "Sejalsoni30",
       "fullName": "Sejalsoni30/Sejalsoni30",
       "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
@@ -76,7 +95,7 @@
       "pushedDate": "2026-12-31",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 40,
+      "commits": 41,
       "contributors": [
         {
           "login": "Sejalsoni30",
@@ -583,25 +602,6 @@
         {
           "login": "Sejalsoni30",
           "contributions": 14
-        }
-      ]
-    },
-    {
-      "name": "AgroSenseAI",
-      "fullName": "Sejalsoni30/AgroSenseAI",
-      "repoUrl": "https://github.com/Sejalsoni30/AgroSenseAI",
-      "homepageUrl": "https://agro-sense-ai-beta.vercel.app/",
-      "language": "TypeScript",
-      "stars": 0,
-      "isFork": false,
-      "pushedDate": "2026-10-31",
-      "prs": 0,
-      "mergedPrs": 0,
-      "commits": 17,
-      "contributors": [
-        {
-          "login": "Sejalsoni30",
-          "contributions": 17
         }
       ]
     },

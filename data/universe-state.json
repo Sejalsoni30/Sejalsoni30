@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timeZone": "Asia/Kolkata",
-  "previousId": "DEEP_ORBIT",
-  "id": "ECLIPSE_ANOMALY",
-  "label": "ECLIPSE ANOMALY",
-  "mood": "rare universe alignment",
-  "accent": "#EC4899",
-  "secondary": "#06B6D4",
-  "heroMessage": "Rare signal detected — blue, violet, and pink synced in orbit.",
-  "quote": "Curiosity found a hidden orbit. Enjoy the rare boot.",
-  "rare": true
+  "previousId": "ECLIPSE_ANOMALY",
+  "id": "NIGHT_SHIP",
+  "label": "NIGHT SHIP",
+  "mood": "late-night polish",
+  "accent": "#3B82F6",
+  "secondary": "#7C3AED",
+  "heroMessage": "Midnight navy screens, crisp diffs, and clean previews.",
+  "quote": "One more test before calling it a night.",
+  "rare": false
 }
