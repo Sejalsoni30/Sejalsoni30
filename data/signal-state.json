@@ -2,6 +2,22 @@
   "syncedDate": "2027-01-02",
   "latest": [
     {
+      "name": "Netflix-India-Subscript…",
+      "fullName": "Netflix-India-Subscription-Support-Analytics",
+      "language": "Jupyter Notebook",
+      "pushedDate": "2027-01-02",
+      "htmlUrl": "https://github.com/Sejalsoni30/Netflix-India-Subscription-Support-Analytics",
+      "homepage": ""
+    },
+    {
+      "name": "FieldMate_AI",
+      "fullName": "FieldMate_AI",
+      "language": "TypeScript",
+      "pushedDate": "2027-01-02",
+      "htmlUrl": "https://github.com/Sejalsoni30/FieldMate_AI",
+      "homepage": ""
+    },
+    {
       "name": "RepairProof",
       "fullName": "RepairProof",
       "language": "TypeScript",
@@ -10,28 +26,12 @@
       "homepage": "https://repair-proof-p9wu.vercel.app/"
     },
     {
-      "name": "FieldMate_AI",
-      "fullName": "FieldMate_AI",
-      "language": "Code",
-      "pushedDate": "2027-01-01",
-      "htmlUrl": "https://github.com/Sejalsoni30/FieldMate_AI",
-      "homepage": ""
-    },
-    {
       "name": "AgroSenseAI",
       "fullName": "AgroSenseAI",
       "language": "TypeScript",
       "pushedDate": "2026-12-31",
       "htmlUrl": "https://github.com/Sejalsoni30/AgroSenseAI",
       "homepage": "https://agro-sense-ai-beta.vercel.app/"
-    },
-    {
-      "name": "Sejal-Portfolio",
-      "fullName": "Sejal-Portfolio",
-      "language": "JavaScript",
-      "pushedDate": "2026-12-29",
-      "htmlUrl": "https://github.com/Sejalsoni30/Sejal-Portfolio",
-      "homepage": "https://sejalsoni.xyz/"
     }
   ]
 }

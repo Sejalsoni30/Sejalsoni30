@@ -1,10 +1,10 @@
 {
   "username": "Sejalsoni30",
   "totals": {
-    "publicRepos": 44,
+    "publicRepos": 45,
     "totalPrs": 24,
     "mergedPrs": 23,
-    "publicCommits": 665
+    "publicCommits": 677
   },
   "repos": [
     {
@@ -66,6 +66,44 @@
   ],
   "allRepos": [
     {
+      "name": "Netflix-India-Subscription-Support-Analytics",
+      "fullName": "Sejalsoni30/Netflix-India-Subscription-Support-Analytics",
+      "repoUrl": "https://github.com/Sejalsoni30/Netflix-India-Subscription-Support-Analytics",
+      "homepageUrl": "",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2027-01-02",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 1,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 1
+        }
+      ]
+    },
+    {
+      "name": "FieldMate_AI",
+      "fullName": "Sejalsoni30/FieldMate_AI",
+      "repoUrl": "https://github.com/Sejalsoni30/FieldMate_AI",
+      "homepageUrl": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "isFork": false,
+      "pushedDate": "2027-01-02",
+      "prs": 0,
+      "mergedPrs": 0,
+      "commits": 11,
+      "contributors": [
+        {
+          "login": "Sejalsoni30",
+          "contributions": 11
+        }
+      ]
+    },
+    {
       "name": "Sejalsoni30",
       "fullName": "Sejalsoni30/Sejalsoni30",
       "repoUrl": "https://github.com/Sejalsoni30/Sejalsoni30",
@@ -76,7 +114,7 @@
       "pushedDate": "2027-01-02",
       "prs": 0,
       "mergedPrs": 0,
-      "commits": 44,
+      "commits": 45,
       "contributors": [
         {
           "login": "Sejalsoni30",
@@ -102,20 +140,6 @@
           "contributions": 32
         }
       ]
-    },
-    {
-      "name": "FieldMate_AI",
-      "fullName": "Sejalsoni30/FieldMate_AI",
-      "repoUrl": "https://github.com/Sejalsoni30/FieldMate_AI",
-      "homepageUrl": "",
-      "language": null,
-      "stars": 0,
-      "isFork": false,
-      "pushedDate": "2027-01-01",
-      "prs": 0,
-      "mergedPrs": 0,
-      "commits": 0,
-      "contributors": []
     },
     {
       "name": "AgroSenseAI",
