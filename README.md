@@ -82,9 +82,9 @@
 
 | # | Repository | Language | Stars | PRs | Commits | Coordinators / Contributors | Updated |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: |
-| 1 | [RepairProof](https://github.com/Sejalsoni30/RepairProof) · [Live ↗](https://repair-proof-p9wu.vercel.app/) | TypeScript | 0 | 0 | 32 | [@Sejalsoni30](https://github.com/Sejalsoni30) (32) | 2027-01-01 |
-| 2 | [FieldMate_AI](https://github.com/Sejalsoni30/FieldMate_AI) | — | 0 | 0 | 0 | — | 2027-01-01 |
-| 3 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 43 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2027-01-01 |
+| 1 | [Sejalsoni30](https://github.com/Sejalsoni30/Sejalsoni30) | JavaScript | 0 | 0 | 44 | [@Sejalsoni30](https://github.com/Sejalsoni30) (23) | 2027-01-02 |
+| 2 | [RepairProof](https://github.com/Sejalsoni30/RepairProof) · [Live ↗](https://repair-proof-p9wu.vercel.app/) | TypeScript | 0 | 0 | 32 | [@Sejalsoni30](https://github.com/Sejalsoni30) (32) | 2027-01-01 |
+| 3 | [FieldMate_AI](https://github.com/Sejalsoni30/FieldMate_AI) | — | 0 | 0 | 0 | — | 2027-01-01 |
 | 4 | [AgroSenseAI](https://github.com/Sejalsoni30/AgroSenseAI) · [Live ↗](https://agro-sense-ai-beta.vercel.app/) | TypeScript | 0 | 0 | 22 | [@Sejalsoni30](https://github.com/Sejalsoni30) (22) | 2026-12-31 |
 | 5 | [Sejal-Portfolio](https://github.com/Sejalsoni30/Sejal-Portfolio) · [Live ↗](https://sejalsoni.xyz/) | JavaScript | 10 | 0 | 85 | [@Sejalsoni30](https://github.com/Sejalsoni30) (85) | 2026-12-29 |
 | 6 | [Parda](https://github.com/Sejalsoni30/Parda) | Python | 0 | 0 | 17 | [@Sejalsoni30](https://github.com/Sejalsoni30) (17) | 2026-12-29 |
